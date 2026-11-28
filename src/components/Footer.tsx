@@ -43,7 +43,8 @@ export const Footer = () => {
           </a>
         </div>
         <div className="text-sm text-primary-foreground/85 md:text-right">
-          © {new Date().getFullYear()} Plan B Concept. {t("footer.rights")}
+          {/* The year is baked in at build time; suppress the warning if the visitor's clock is in a later year. */}
+          © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Plan B Concept. {t("footer.rights")}
         </div>
       </div>
       <div className="container mt-3 pt-3 border-t border-accent/10 flex flex-wrap gap-x-5 gap-y-2 text-xs text-primary-foreground/85 justify-center">

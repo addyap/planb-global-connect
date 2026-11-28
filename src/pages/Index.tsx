@@ -12,100 +12,39 @@ import { MobileCTA } from "@/components/MobileCTA";
 import { FAQ } from "@/components/sections/FAQ";
 import { Area } from "@/components/sections/Area";
 import { Contact } from "@/components/sections/Contact";
-import { useEffect, useMemo } from "react";
+import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-import en from "@/i18n/locales/en";
-
-const SITE = "https://www.planb-concept.com";
+import { SERVICES, SITE } from "@/site/pages";
+import { AREA_SERVED, ORG_ID, faqPage } from "@/site/jsonld";
+import { useLocalePath, useLinkLang } from "@/site/locale";
 
 const Index = () => {
-  const { i18n } = useTranslation();
+  const { t } = useTranslation();
+  const lp = useLocalePath();
+  const lang = useLinkLang();
 
-  useEffect(() => {
-    document.documentElement.lang = i18n.resolvedLanguage ?? "en";
-  }, [i18n.resolvedLanguage]);
-
+  // Service + FAQ structured data in the page's own language, linking each service to its page.
   const jsonLd = useMemo(() => {
-    const services: { slug: string; name: string; description: string }[] = [
-      {
-        slug: "owners-representative",
-        name: "Owner's Representative",
-        description:
-          "Acting on the client's behalf throughout the project, managing architects, contractors and suppliers. Especially valuable for owners based outside France.",
-      },
-      {
-        slug: "villa-renovation",
-        name: "Villa Renovation Management",
-        description:
-          "End-to-end coordination of villa renovations on the Côte d'Azur, from initial scoping through to final handover. Permits, planning, trades and snagging — all handled.",
-      },
-      {
-        slug: "new-build-pm",
-        name: "New Build Project Management",
-        description:
-          "Managing new construction projects from ground-breaking to occupation, with liaison across architects, structural engineers and the full trade chain.",
-      },
-      {
-        slug: "construction-advisory",
-        name: "Construction Advisory",
-        description:
-          "Independent technical advice before commitment: feasibility studies, quote analysis, contractor selection and second opinions on existing plans.",
-      },
-      {
-        slug: "site-monitoring-qc",
-        name: "Site Monitoring & Quality Control",
-        description:
-          "Regular site visits with detailed photographic reports, ensuring work meets specification and schedule. Issues are flagged early before they become expensive.",
-      },
-      {
-        slug: "bilingual-client-liaison",
-        name: "Bilingual Client Liaison",
-        description:
-          "Bridging the gap between English-speaking owners and French trades: translation of technical documents, contract review and on-site interpretation during critical meetings.",
-      },
-    ];
-
-    const serviceNodes = services.map((s) => ({
+    const items = t("services.items", { returnObjects: true }) as { t: string; d: string }[];
+    const faq = t("faq.items", { returnObjects: true }) as { q: string; a: string }[];
+    const serviceNodes = SERVICES.map((s, i) => ({
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": `${SITE}/#service-${s.slug}`,
-      name: s.name,
-      serviceType: s.name,
-      provider: { "@id": `${SITE}/#organization` },
-      areaServed: [
-        { "@type": "AdministrativeArea", "name": "Var (83), France" },
-        { "@type": "AdministrativeArea", "name": "Alpes-Maritimes (06), France" },
-      ],
-      description: s.description,
+      "@id": `${SITE}${lp(`service:${s.key}`)}#service`,
+      url: `${SITE}${lp(`service:${s.key}`)}`,
+      name: items[i]?.t,
+      serviceType: items[i]?.t,
+      provider: { "@id": ORG_ID },
+      areaServed: AREA_SERVED,
+      description: items[i]?.d,
     }));
-
-    return [
-      ...serviceNodes,
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        inLanguage: "en",
-        // FAQ JSON-LD is always English (inLanguage: "en" above) so it's sourced from
-        // en.ts directly rather than the active locale — keeps this in sync with the
-        // canonical copy without depending on which language the visitor is viewing.
-        mainEntity: en.faq.items.map(({ q, a }) => ({
-          "@type": "Question",
-          name: q,
-          acceptedAnswer: { "@type": "Answer", text: a },
-        })),
-      },
-    ];
-  }, []);
-
+    return [...serviceNodes, faqPage(faq, lang)];
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [t, lang]);
 
   return (
     <div className="min-h-screen bg-background font-body text-foreground">
-      <SEO
-        title="Project Management Côte d'Azur | Plan B Concept"
-        description="Bilingual owner's representative and villa renovation project manager on the French Riviera, Var (83) & Alpes-Maritimes (06). 30+ years on the ground."
-        path="/"
-        jsonLd={jsonLd}
-      />
+      <SEO title={t("seo.home.title")} description={t("seo.home.description")} jsonLd={jsonLd} />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2 focus:rounded">
         Skip to main content
       </a>

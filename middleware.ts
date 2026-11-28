@@ -1,19 +1,11 @@
 // Vercel Edge Middleware.
 // The SPA rewrite in vercel.json serves index.html (HTTP 200) for every
-// unmatched path so client-side routing can take over. React Router then
-// renders NotFound.tsx with a noindex tag — but a raw-HTML reader (some
-// bots, social-preview crawlers) never runs that JS, so it sees a fully
-// indexable homepage clone at a broken URL. This middleware gives those
-// readers an honest 404 status while still returning real HTML for the
-// client to hydrate and route normally.
+// unmatched path so client-side routing can take over. This middleware answers unknown
+// URLs with an honest 404 status and the prerendered NotFound page instead.
 
-const KNOWN_ROUTES = new Set([
-  "/",
-  "/questionnaire",
-  "/mentions-legales",
-  "/politique-de-confidentialite",
-  "/cgu",
-]);
+import { ALL_PATHS, normalizePath } from "./src/site/pages";
+
+const KNOWN_ROUTES = new Set(ALL_PATHS);
 
 const HAS_FILE_EXTENSION = /\.[a-zA-Z0-9]+$/;
 
@@ -23,7 +15,7 @@ export const config = {
 
 export default async function middleware(request: Request) {
   const url = new URL(request.url);
-  const pathname = url.pathname.replace(/\/+$/, "") || "/";
+  const pathname = normalizePath(url.pathname);
 
   // /_vercel/* is Vercel's own endpoints (e.g. Web Analytics beacons) and /api/* is our
   // own Vercel Functions (form submission) — never 404 them.
@@ -36,9 +28,10 @@ export default async function middleware(request: Request) {
     return;
   }
 
-  const homepage = await fetch(new URL("/", request.url));
-  return new Response(homepage.body, {
+  // dist/404.html is the prerendered NotFound page (noindex), built by scripts/prerender-routes.ts.
+  const notFound = await fetch(new URL("/404.html", request.url));
+  return new Response(notFound.body, {
     status: 404,
-    headers: homepage.headers,
+    headers: notFound.headers,
   });
 }

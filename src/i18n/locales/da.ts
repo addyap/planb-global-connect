@@ -28,6 +28,7 @@ const da = {
   services: {
     title: "Hvad jeg gør",
     subtitle: "Strukturerede tjenester for private kunder, investorer og udviklere.",
+    learnMore: "Læs mere",
     items: [
       { t: "Bygherrerepræsentation", d: "Jeg handler på dine vegne gennem hele projektet og styrer arkitekter, entreprenører og leverandører, så du ikke behøver være på pladsen dagligt. Særligt værdifuldt for ejere uden for Frankrig.", b: "Dit projekt, drevet på stedet — uden flyrejserne." },
       { t: "Styring af villarenovering", d: "Fuld koordinering af villarenoveringer på Côte d'Azur, fra første afdækning til endelig aflevering. Tilladelser, planlægning, fag, mangler — alt håndteres.", b: "Fra første skitse til sidste manglepunkt." },

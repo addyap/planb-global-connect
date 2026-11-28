@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
+import { useLocalePath } from "@/site/locale";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CONTACT } from "@/lib/contact";
@@ -8,6 +9,7 @@ import { track } from "@/lib/track";
 /** Mid-page conversion point right after the services, so readers don't have to scroll to the end to act. */
 export const ProjectCTA = () => {
   const { t } = useTranslation();
+  const lp = useLocalePath();
   const wa = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(t("contact.whatsappPrefill"))}`;
   return (
     <section aria-labelledby="project-cta-title" className="bg-primary text-primary-foreground">
@@ -20,7 +22,7 @@ export const ProjectCTA = () => {
         </div>
         <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
           <Button asChild size="lg" className="bg-accent font-semibold text-accent-foreground shadow-gold hover:bg-accent/90">
-            <Link to="/questionnaire">
+            <Link to={lp("questionnaire")}>
               {t("questionnaire.title")} <ArrowRight className="h-4 w-4" />
             </Link>
           </Button>

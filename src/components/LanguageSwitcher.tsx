@@ -7,10 +7,24 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Globe, Check, ChevronDown } from "lucide-react";
+import { useLocation, useNavigate } from "react-router-dom";
+import { findPage, isBilingual, pathFor, urlLang } from "@/site/pages";
 
 export const LanguageSwitcher = () => {
   const { t, i18n } = useTranslation();
+  const location = useLocation();
+  const navigate = useNavigate();
   const current = LANGUAGES.find((l) => l.code === i18n.resolvedLanguage) ?? LANGUAGES[0];
+
+  // French lives at /fr URLs, everything else at the unprefixed ones: switching to or away
+  // from French moves to the page's other URL (language first, so LanguageRouteSync agrees).
+  const choose = async (code: string) => {
+    const hit = findPage(location.pathname);
+    await i18n.changeLanguage(code);
+    if (!hit || !isBilingual(hit.page)) return;
+    const target = code === "fr" ? "fr" : "en";
+    if (urlLang(location.pathname) !== target) navigate(pathFor(hit.page.id, target) + location.hash);
+  };
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
@@ -28,7 +42,7 @@ export const LanguageSwitcher = () => {
           return (
             <DropdownMenuItem
               key={lng.code}
-              onClick={() => i18n.changeLanguage(lng.code)}
+              onClick={() => choose(lng.code)}
               className={`flex items-center gap-3 cursor-pointer rounded-sm py-2 ${active ? "bg-accent/15" : ""}`}
             >
               <span className="w-9 text-[11px] font-bold uppercase tracking-wider text-accent">{lng.label}</span>

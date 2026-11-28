@@ -28,6 +28,7 @@ const de = {
   services: {
     title: "Leistungen",
     subtitle: "Strukturierte Leistungen für Privatkunden, Investoren und Bauträger.",
+    learnMore: "Mehr erfahren",
     items: [
       { t: "Bauherrenvertretung", d: "Ich handle in Ihrem Namen über den gesamten Projektverlauf und steuere Architekten, Unternehmen und Lieferanten, damit Sie nicht täglich vor Ort sein müssen. Besonders wertvoll für Eigentümer außerhalb Frankreichs.", b: "Ihr Projekt — vor Ort geführt, ohne die Flüge." },
       { t: "Steuerung von Villa-Renovierungen", d: "Vollständige Koordination von Villa-Renovierungen an der Côte d'Azur — von der ersten Bestandsaufnahme bis zur Endabnahme. Genehmigungen, Planung, Gewerke, Mängelbeseitigung — alles abgedeckt.", b: "Von der ersten Skizze bis zur letzten Mängelliste." },

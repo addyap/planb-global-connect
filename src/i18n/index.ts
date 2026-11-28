@@ -27,7 +27,8 @@ const lazyLocales: Record<string, () => Promise<{ default: unknown }>> = {
   ru: () => import("./locales/ru"),
 };
 
-i18n
+// Resolves once the detected language's resources are loaded (main.tsx and the prerender wait for it).
+export const i18nReady = i18n
   .use(LanguageDetector)
   .use(
     resourcesToBackend(async (language: string, _namespace: string) => {

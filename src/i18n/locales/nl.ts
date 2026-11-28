@@ -28,6 +28,7 @@ const nl = {
   services: {
     title: "Wat ik doe",
     subtitle: "Gestructureerde diensten voor particulieren, investeerders en ontwikkelaars.",
+    learnMore: "Meer lezen",
     items: [
       { t: "Vertegenwoordiging opdrachtgever", d: "Ik handel namens u gedurende het hele project en stuur architecten, aannemers en leveranciers aan zodat u niet dagelijks op de bouwplaats hoeft te zijn. Bijzonder waardevol voor eigenaren buiten Frankrijk.", b: "Uw project, op de bouwplaats geleid — zonder de vluchten." },
       { t: "Coördinatie villarenovatie", d: "Volledige coördinatie van villarenovaties aan de Côte d'Azur, van eerste scoping tot eindoplevering. Vergunningen, planning, vakmensen, opleverpunten — alles afgehandeld.", b: "Van eerste schets tot laatste opleverpunt." },

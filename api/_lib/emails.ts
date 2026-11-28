@@ -16,7 +16,8 @@ import no from "../../src/i18n/locales/no.js";
 import ru from "../../src/i18n/locales/ru.js";
 import { CONFIRMATION_COPY, LANGUAGE_NAMES_FR } from "./email-copy.js";
 
-type Locale = typeof en;
+// Page titles (`seo`) exist only in EN/FR — the other UI languages fall back to English for those.
+type Locale = Omit<typeof en, "seo">;
 
 const LOCALES: Record<string, Locale> = { en, fr, nl, de, sv, da, no, ru } as Record<string, Locale>;
 

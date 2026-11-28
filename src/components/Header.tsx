@@ -9,22 +9,32 @@ import { Menu, MessageCircle, Phone, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { scrollToSection } from "@/lib/scroll";
 import { track } from "@/lib/track";
+import { useLocalePath } from "@/site/locale";
+import { findPage } from "@/site/pages";
 
-type NavItem = { key: string; path: string; sectionId?: string };
+type NavItemDef = { key: string; page: string; sectionId?: string };
+type NavItem = NavItemDef & { path: string };
 
-const navItems: NavItem[] = [
-  { key: "home", path: "/", sectionId: "home" },
-  { key: "about", path: "/#about", sectionId: "about" },
-  { key: "services", path: "/#services", sectionId: "services" },
-  { key: "questionnaire", path: "/questionnaire" },
-  { key: "area", path: "/#area", sectionId: "area" },
-  { key: "contact", path: "/#contact", sectionId: "contact" },
+const navItemDefs: NavItemDef[] = [
+  { key: "home", page: "home", sectionId: "home" },
+  { key: "about", page: "home", sectionId: "about" },
+  { key: "services", page: "home", sectionId: "services" },
+  { key: "questionnaire", page: "questionnaire" },
+  { key: "area", page: "home", sectionId: "area" },
+  { key: "contact", page: "home", sectionId: "contact" },
 ];
 
 export const Header = () => {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const location = useLocation();
+  const lp = useLocalePath();
+  const homePath = lp("home");
+  // Links follow the page's language (/fr pages link to /fr pages).
+  const navItems: NavItem[] = navItemDefs.map((item) => ({
+    ...item,
+    path: item.sectionId && item.sectionId !== "home" ? lp(item.page, item.sectionId) : lp(item.page),
+  }));
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [visible, setVisible] = useState(true);
@@ -93,7 +103,7 @@ export const Header = () => {
     e.preventDefault();
     setOpen(false);
     if (item.sectionId) {
-      if (location.pathname !== "/") navigate(`/#${item.sectionId}`);
+      if (location.pathname !== homePath) navigate(`${homePath}#${item.sectionId}`);
       else scrollToSection(item.sectionId);
       return;
     }
@@ -111,7 +121,7 @@ export const Header = () => {
       )}
     >
       <div className="container flex h-16 items-center justify-between md:h-20">
-        <a href="/" onClick={(e) => handleNav(e, navItems[0])} className="group flex items-center gap-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" aria-label="Plan B Concept — home">
+        <a href={homePath} onClick={(e) => handleNav(e, navItems[0])} className="group flex items-center gap-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent" aria-label="Plan B Concept — home">
           <img
             src={logo}
             alt="Plan B Concept"
@@ -136,7 +146,7 @@ export const Header = () => {
         </nav>
 
         <div className="flex items-center gap-3 md:gap-5">
-          {!["/mentions-legales", "/politique-de-confidentialite", "/cgu"].includes(location.pathname) && (
+          {findPage(location.pathname)?.page.kind !== "legal" && (
             <LanguageSwitcher />
           )}
           <Button

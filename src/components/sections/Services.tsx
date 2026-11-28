@@ -1,8 +1,12 @@
 import { useTranslation } from "react-i18next";
-import { HardHat, Users2, Compass, Eye, Lightbulb, Languages } from "lucide-react";
+import { Link } from "react-router-dom";
+import { HardHat, Users2, Compass, Eye, Lightbulb, Languages, ArrowRight } from "lucide-react";
+import { SERVICES } from "@/site/pages";
+import { useLocalePath } from "@/site/locale";
 
 export const Services = () => {
   const { t } = useTranslation();
+  const lp = useLocalePath();
   const items = t("services.items", { returnObjects: true }) as { t: string; d: string; b: string }[];
   const icons = [Users2, HardHat, Compass, Lightbulb, Eye, Languages];
   return (
@@ -30,7 +34,15 @@ export const Services = () => {
                   <div className="min-w-0 flex-1">
                     <h3 className="font-display text-xl font-semibold text-primary mb-2">{s.t}</h3>
                     <p className="text-foreground/75 leading-relaxed mb-3">{s.d}</p>
-                    <p className="text-sm font-medium text-secondary">→ {s.b}</p>
+                    <p className="text-sm font-medium text-secondary mb-4">→ {s.b}</p>
+                    {SERVICES[i] && (
+                      <Link
+                        to={lp(`service:${SERVICES[i].key}`)}
+                        className="inline-flex items-center gap-1 text-sm font-semibold text-primary underline-offset-4 hover:text-secondary hover:underline after:absolute after:inset-0 after:content-['']"
+                      >
+                        {t("services.learnMore")}<span className="sr-only">: {s.t}</span> <ArrowRight className="h-4 w-4" />
+                      </Link>
+                    )}
                   </div>
                 </div>
               </article>

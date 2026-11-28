@@ -1,4 +1,14 @@
 const fr = {
+  seo: {
+    home: {
+      title: "Coordination de travaux Côte d'Azur | Plan B Concept",
+      description: "Maître d'ouvrage délégué et rénovation de villas sur la Côte d'Azur, Var (83) et Alpes-Maritimes (06). Bilingue français-anglais, 30+ ans de terrain.",
+    },
+    questionnaire: {
+      title: "Questionnaire projet | Plan B Concept — Côte d'Azur",
+      description: "Décrivez votre projet de rénovation, de construction ou d'amélioration sur la Côte d'Azur. Anthony Gratton étudie votre dossier et vous répond en français ou en anglais.",
+    },
+  },
   nav: { home: "Accueil", about: "À propos", services: "Mes prestations", questionnaire: "Questionnaire", area: "Zone", contact: "Contact" },
   cta: { contact: "Contact", whatsapp: "WhatsApp", discuss: "Parlons de votre projet dès aujourd'hui", changeLanguage: "Changer de langue" },
   hero: {
@@ -28,6 +38,7 @@ const fr = {
   services: {
     title: "Mes prestations",
     subtitle: "Des services structurés pour particuliers, investisseurs et promoteurs.",
+    learnMore: "En savoir plus",
     items: [
       { t: "Maître d'ouvrage délégué", d: "J'agis en votre nom tout au long du projet, en pilotant architectes, entreprises et fournisseurs pour que vous n'ayez pas à être sur place tous les jours. Particulièrement précieux pour les propriétaires basés hors de France.", b: "Votre projet, suivi sur le terrain — sans les allers-retours." },
       { t: "Pilotage de rénovation de villa", d: "Coordination complète des rénovations de villas sur la Côte d'Azur, du cadrage initial à la livraison finale. Autorisations, planning, corps d'état, levée des réserves — tout est pris en charge.", b: "De la première esquisse à la dernière réserve levée." },

@@ -1,6 +1,7 @@
 import { useEffect, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
+import { useLocalePath } from "@/site/locale";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SEO } from "@/components/SEO";
@@ -20,6 +21,7 @@ type LegalPageLayoutProps = {
 
 export const LegalPageLayout = ({ seoTitle, seoDescription, path, heading, lastUpdated, children }: LegalPageLayoutProps) => {
   const { t, i18n } = useTranslation();
+  const lp = useLocalePath();
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -44,7 +46,7 @@ export const LegalPageLayout = ({ seoTitle, seoDescription, path, heading, lastU
           {showFrenchOnlyNotice && (
             <div className="mb-8 rounded-lg border border-accent/30 bg-accent/10 px-4 py-3 text-sm text-foreground/90">
               {t("legal.frenchOnlyNotice")}{" "}
-              <Link to="/" className="text-accent underline hover:no-underline">
+              <Link to={lp("home")} className="text-accent underline hover:no-underline">
                 {t("nav.home")}
               </Link>
             </div>

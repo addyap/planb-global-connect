@@ -1,15 +1,51 @@
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Fragment } from "react";
+import { Link } from "react-router-dom";
 import { MapPin, Plane, Anchor } from "lucide-react";
+import { useLocalePath } from "@/site/locale";
+
+// Towns with their own page (src/site/pages.ts AREAS); the rest are plain text.
+const TOWN_PAGE: Record<string, string> = {
+  "Saint-Tropez": "saint-tropez",
+  Cannes: "cannes",
+  Antibes: "antibes",
+  "Cap d'Antibes": "antibes",
+  Nice: "nice",
+  Mougins: "mougins",
+  Valbonne: "mougins",
+  Grasse: "mougins",
+  Monaco: "monaco",
+};
 
 export const Area = () => {
   const { t } = useTranslation();
+  const lp = useLocalePath();
+  const townList = (names: string[]) =>
+    names.map((name, i) => (
+      <Fragment key={name}>
+        {i > 0 && " · "}
+        {TOWN_PAGE[name] ? (
+          <Link to={lp(`area:${TOWN_PAGE[name]}`)} className="underline decoration-accent/50 underline-offset-4 hover:text-accent">
+            {name}
+          </Link>
+        ) : (
+          name
+        )}
+      </Fragment>
+    ));
   const depts = t("area.depts", { returnObjects: true }) as { code: string; name: string }[];
   const towns = t("area.towns", { returnObjects: true }) as { var: string[]; am: string[]; monaco: string[] };
   const varCommunes = towns.var;
   const amCommunes = towns.am;
   const monacoCommunes = towns.monaco;
   // The map pin's pulse is SVG (SMIL) animation, which CSS can't pause, so skip it entirely.
-  const reduceMotion = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  // Read after mount: the prerendered HTML can't know the visitor's setting, and reading it
+  // during render would make the first client render differ from it.
+  const [reduceMotion, setReduceMotion] = useState(false);
+  useEffect(() => {
+    setReduceMotion(Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches));
+  }, []);
 
 
   // Cities along the Riviera coast (positioned along the coastline path)
@@ -211,15 +247,15 @@ export const Area = () => {
         <div className="grid md:grid-cols-3 gap-6">
           <div className="p-6 rounded-2xl border border-accent/25 bg-primary-foreground/[0.03] backdrop-blur-sm">
             <h3 className="font-display text-accent text-sm tracking-[0.2em] uppercase mb-4">{t("area.varLabel")}</h3>
-            <p className="text-primary-foreground/90 leading-relaxed">{varCommunes.join(" · ")}</p>
+            <p className="text-primary-foreground/90 leading-relaxed">{townList(varCommunes)}</p>
           </div>
           <div className="p-6 rounded-2xl border border-accent/25 bg-primary-foreground/[0.03] backdrop-blur-sm">
             <h3 className="font-display text-accent text-sm tracking-[0.2em] uppercase mb-4">{t("area.amLabel")}</h3>
-            <p className="text-primary-foreground/90 leading-relaxed">{amCommunes.join(" · ")}</p>
+            <p className="text-primary-foreground/90 leading-relaxed">{townList(amCommunes)}</p>
           </div>
           <div className="p-6 rounded-2xl border border-accent/25 bg-primary-foreground/[0.03] backdrop-blur-sm">
             <h3 className="font-display text-accent text-sm tracking-[0.2em] uppercase mb-4">{t("area.monacoLabel")}</h3>
-            <p className="text-primary-foreground/90 leading-relaxed">{monacoCommunes.join(" · ")}</p>
+            <p className="text-primary-foreground/90 leading-relaxed">{townList(monacoCommunes)}</p>
           </div>
         </div>
 

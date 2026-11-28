@@ -1,87 +1,67 @@
 /**
- * Postbuild sanity check.
- *
- * Verifies:
- *   1. dist/index.html exists (SPA entry point built correctly).
- *   2. vercel.json is present at the repo root (Vercel reads it from
- *      the repo root, NOT from dist/, so it must be version-controlled
- *      at the project root — never moved into dist/).
- *   3. Each prerendered route's <title> contains the expected substring,
- *      so a silent regex miss in prerender-routes.ts fails the build
- *      instead of shipping wrong meta to crawlers.
- *
- * Exits non-zero on failure so CI/the deploy aborts before shipping
- * a broken build.
+ * Postbuild sanity check — fails the build (so Vercel doesn't deploy) when a prerendered
+ * page is missing or wrong. For every URL in src/site/pages.ts it checks that
+ * dist/<route>/index.html exists and has:
+ *   - exactly one <title>, unique across the site, and a meta description;
+ *   - a canonical pointing at its own URL, and hreflang en/fr/x-default if bilingual;
+ *   - the right <html lang> (fr under /fr and on the French-only legal pages);
+ *   - the rendered page body (data-ssr-path on #root and exactly one <h1>).
+ * Plus dist/404.html (noindex) and vercel.json at the repo root (Vercel reads it from
+ * there, not from dist/).
  */
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { PAGES, SITE, isBilingual, type Lang } from "../src/site/pages";
 
 const root = process.cwd();
-const existenceChecks: { path: string; label: string }[] = [
-  { path: resolve(root, "dist/index.html"), label: "dist/index.html" },
-  { path: resolve(root, "vercel.json"), label: "vercel.json (repo root)" },
-  { path: resolve(root, "dist/questionnaire/index.html"), label: "dist/questionnaire/index.html" },
-  { path: resolve(root, "dist/mentions-legales/index.html"), label: "dist/mentions-legales/index.html" },
-  { path: resolve(root, "dist/politique-de-confidentialite/index.html"), label: "dist/politique-de-confidentialite/index.html" },
-  { path: resolve(root, "dist/cgu/index.html"), label: "dist/cgu/index.html" },
-];
-
-// Per-route expected <title> substring. Must match exactly what
-// scripts/prerender-routes.ts writes — if these diverge, the build fails.
-const titleChecks: { file: string; route: string; expected: string }[] = [
-  { file: "dist/index.html", route: "/", expected: "Project Management Côte d'Azur | Plan B Concept" },
-  { file: "dist/questionnaire/index.html", route: "/questionnaire", expected: "Project Brief Questionnaire" },
-  { file: "dist/mentions-legales/index.html", route: "/mentions-legales", expected: "Mentions légales" },
-  { file: "dist/politique-de-confidentialite/index.html", route: "/politique-de-confidentialite", expected: "Politique de confidentialité" },
-  { file: "dist/cgu/index.html", route: "/cgu", expected: "Conditions Générales d'Utilisation" },
-];
-
 let failed = false;
+let pageFailed = false;
+const fail = (msg: string) => {
+  console.error(`✗ ${msg}`);
+  failed = pageFailed = true;
+};
 
-for (const { path, label } of existenceChecks) {
-  if (existsSync(path)) {
-    console.log(`✓ exists: ${label}`);
-  } else {
-    console.error(`✗ MISSING: ${label}`);
-    failed = true;
+if (!existsSync(resolve(root, "vercel.json"))) fail("vercel.json missing at repo root");
+
+const fileFor = (path: string) => resolve(root, "dist", path === "/" ? "" : path.slice(1), "index.html");
+const titles = new Map<string, string>();
+
+for (const page of PAGES) {
+  for (const [lang, path] of Object.entries(page.paths) as [Lang, string][]) {
+    pageFailed = false;
+    const file = fileFor(path);
+    if (!existsSync(file)) {
+      fail(`${path}: ${file} missing`);
+      continue;
+    }
+    const html = readFileSync(file, "utf8");
+    const titleTags = html.match(/<title>[\s\S]*?<\/title>/g) ?? [];
+    const title = titleTags[0]?.replace(/<\/?title>/g, "") ?? "";
+    if (titleTags.length !== 1) fail(`${path}: ${titleTags.length} <title> tags`);
+    if (titles.has(title)) fail(`${path}: same title as ${titles.get(title)} ("${title}")`);
+    titles.set(title, path);
+    if (!/<meta name="description" content="[^"]{50,}"/.test(html)) fail(`${path}: meta description missing or too short`);
+    if (!html.includes(`<link rel="canonical" href="${SITE}${path}"`)) fail(`${path}: canonical missing or wrong`);
+    if (isBilingual(page)) {
+      for (const hl of ["en", "fr", "x-default"]) {
+        if (!html.includes(`hreflang="${hl}"`)) fail(`${path}: hreflang ${hl} missing`);
+      }
+    }
+    if (!html.includes(`<html lang="${lang}"`)) fail(`${path}: <html lang> should be ${lang}`);
+    if (!html.includes(`data-ssr-path="${path}"`)) fail(`${path}: page body not prerendered`);
+    const h1s = (html.match(/<h1[\s>]/g) ?? []).length;
+    if (h1s !== 1) fail(`${path}: ${h1s} <h1> in the prerendered body`);
+    if (!pageFailed) console.log(`✓ ${path} — ${title}`);
   }
 }
 
-// HTML entity decode for the few entities our escape function emits.
-const decode = (s: string) =>
-  s
-    .replace(/&#39;/g, "'")
-    .replace(/&quot;/g, '"')
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">");
-
-for (const { file, route, expected } of titleChecks) {
-  const full = resolve(root, file);
-  if (!existsSync(full)) {
-    // Already reported above.
-    continue;
-  }
-  const html = readFileSync(full, "utf8");
-  const m = html.match(/<title>([\s\S]*?)<\/title>/i);
-  if (!m) {
-    console.error(`✗ TITLE MISSING in ${file} (route ${route})`);
-    failed = true;
-    continue;
-  }
-  const actual = decode(m[1]).trim();
-  if (!actual.includes(expected)) {
-    console.error(`✗ TITLE MISMATCH in ${file} (route ${route})`);
-    console.error(`    expected substring: ${expected}`);
-    console.error(`    actual title:       ${actual}`);
-    failed = true;
-  } else {
-    console.log(`✓ title ok: ${route} → "${actual}"`);
-  }
-}
+const notFound = resolve(root, "dist/404.html");
+if (!existsSync(notFound)) fail("dist/404.html missing");
+else if (!readFileSync(notFound, "utf8").includes('content="noindex')) fail("dist/404.html is not noindex");
+else console.log("✓ 404.html (noindex)");
 
 if (failed) {
-  console.error("\nPostbuild check failed. Aborting.");
+  console.error("\nPostbuild check FAILED.");
   process.exit(1);
 }
 console.log("\nPostbuild check passed.");

@@ -1,31 +1,10 @@
-// Generates public/sitemap.xml. Runs via predev / prebuild hooks.
+// Generates public/sitemap.xml from src/site/pages.ts. Runs via predev / prebuild hooks.
+// Each language version is its own <url>; bilingual pages list their EN/FR twins as
+// xhtml:link alternates (the sitemap form of hreflang), matching the <link> tags in the HTML.
 import { execFileSync } from "child_process";
 import { existsSync, writeFileSync } from "fs";
 import { resolve } from "path";
-
-const BASE_URL = "https://www.planb-concept.com";
-// Single-page app with client-side i18n: only distinct URLs are listed; no hreflang.
-// `sources` are the files whose content ends up on that page. lastmod is the date of the
-// last commit touching any of them, so it only moves when the page really changes —
-// a build-date lastmod changes on every deploy and search engines learn to ignore it.
-type Route = { path: string; changefreq: string; priority: string; sources: string[] };
-const ROUTES: Route[] = [
-  {
-    path: "/",
-    changefreq: "monthly",
-    priority: "1.0",
-    sources: ["index.html", "src/pages/Index.tsx", "src/components/sections", "src/i18n/locales/en.ts"],
-  },
-  {
-    path: "/questionnaire",
-    changefreq: "monthly",
-    priority: "0.8",
-    sources: ["src/pages/QuestionnairePage.tsx", "src/components/sections/Questionnaire.tsx", "src/i18n/locales/en.ts"],
-  },
-  { path: "/mentions-legales", changefreq: "yearly", priority: "0.3", sources: ["src/pages/MentionsLegales.tsx"] },
-  { path: "/politique-de-confidentialite", changefreq: "yearly", priority: "0.3", sources: ["src/pages/PolitiqueConfidentialite.tsx"] },
-  { path: "/cgu", changefreq: "yearly", priority: "0.3", sources: ["src/pages/CGU.tsx"] },
-];
+import { PAGES, SITE, isBilingual, type Lang } from "../src/site/pages";
 
 const git = (args: string[]) => {
   try {
@@ -34,6 +13,7 @@ const git = (args: string[]) => {
     return "";
   }
 };
+
 // Vercel builds from a shallow clone, where every file older than the cut-off looks like it
 // was last changed in the boundary commit. The committed sitemap was generated locally with
 // full history (predev/prebuild), so keep it rather than overwrite it with wrong dates.
@@ -43,27 +23,42 @@ if (git(["rev-parse", "--is-shallow-repository"]) === "true" && existsSync(OUT))
   process.exit(0);
 }
 
-// No git at all → today.
-const fallback = git(["log", "-1", "--format=%cs"]) || new Date().toISOString().split("T")[0];
-const lastmodFor = (sources: string[]) => git(["log", "-1", "--format=%cs", "--", ...sources]) || fallback;
+// lastmod = last commit touching the page's sources, so it only moves when the page really
+// changes. Sources with uncommitted edits (or no git at all) → today.
+const today = new Date().toISOString().split("T")[0];
+const lastmodFor = (sources: string[]) => {
+  if (git(["status", "--porcelain", "--", ...sources])) return today;
+  return git(["log", "-1", "--format=%cs", "--", ...sources]) || today;
+};
 
-const urls = ROUTES.map(({ path, changefreq, priority, sources }) => {
-  const loc = `${BASE_URL}${path}`;
-  return [
-    `  <url>`,
-    `    <loc>${loc}</loc>`,
-    `    <lastmod>${lastmodFor(sources)}</lastmod>`,
-    `    <changefreq>${changefreq}</changefreq>`,
-    `    <priority>${priority}</priority>`,
-    `  </url>`,
-  ].join("\n");
-}).join("\n");
+const urls = PAGES.flatMap((page) => {
+  const lastmod = lastmodFor(page.sources);
+  const alternates = isBilingual(page)
+    ? [
+        ...(["en", "fr"] as Lang[]).map(
+          (l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${page.paths[l]}"/>`
+        ),
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${page.paths.en}"/>`,
+      ]
+    : [];
+  return (Object.values(page.paths) as string[]).map((path) =>
+    [
+      `  <url>`,
+      `    <loc>${SITE}${path}</loc>`,
+      ...alternates,
+      `    <lastmod>${lastmod}</lastmod>`,
+      `    <changefreq>${page.changefreq}</changefreq>`,
+      `    <priority>${page.priority}</priority>`,
+      `  </url>`,
+    ].join("\n")
+  );
+});
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.join("\n")}
 </urlset>
 `;
 
 writeFileSync(OUT, xml);
-console.log(`sitemap.xml written (${ROUTES.length} routes)`);
+console.log(`sitemap.xml written (${urls.length} URLs)`);

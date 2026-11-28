@@ -1,4 +1,5 @@
 import { useLocation, Link } from "react-router-dom";
+import { useLocalePath } from "@/site/locale";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Header } from "@/components/Header";
@@ -13,13 +14,14 @@ const NotFound = () => {
     // 404 hit; logged via analytics elsewhere if needed.
   }, [location.pathname]);
 
+  const lp = useLocalePath();
   const sections: { href: string; key: "home" | "about" | "services" | "area" | "questionnaire" | "contact" }[] = [
-    { href: "/", key: "home" },
-    { href: "/#about", key: "about" },
-    { href: "/#services", key: "services" },
-    { href: "/#area", key: "area" },
-    { href: "/questionnaire", key: "questionnaire" },
-    { href: "/#contact", key: "contact" },
+    { href: lp("home"), key: "home" },
+    { href: lp("home", "about"), key: "about" },
+    { href: lp("home", "services"), key: "services" },
+    { href: lp("home", "area"), key: "area" },
+    { href: lp("questionnaire"), key: "questionnaire" },
+    { href: lp("home", "contact"), key: "contact" },
   ];
 
   return (

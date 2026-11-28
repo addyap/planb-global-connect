@@ -1,4 +1,14 @@
 const en = {
+  seo: {
+    home: {
+      title: "Project Management Côte d'Azur | Plan B Concept",
+      description: "Bilingual owner's representative and villa renovation project manager on the French Riviera, Var (83) & Alpes-Maritimes (06). 30+ years on the ground.",
+    },
+    questionnaire: {
+      title: "Project Brief Questionnaire | Plan B Concept — Côte d'Azur",
+      description: "Share the details of your renovation, construction or property project on the French Riviera. Anthony Gratton will review your brief and reply in English or French.",
+    },
+  },
   nav: { home: "Home", about: "About Me", services: "What I Do", questionnaire: "Questionnaire", area: "Area", contact: "Contact" },
   cta: { contact: "Contact", whatsapp: "WhatsApp", discuss: "Discuss your project today", changeLanguage: "Change language" },
   hero: {
@@ -28,6 +38,7 @@ const en = {
   services: {
     title: "What I Do",
     subtitle: "Structured services for private clients, investors and developers.",
+    learnMore: "Read more",
     items: [
       { t: "Owner's Representative", d: "Acting on your behalf throughout your project, managing architects, contractors and suppliers so you don't have to be on site daily. Especially valuable for owners based outside France.", b: "Your project, run on the ground — without the flights." },
       { t: "Villa Renovation Management", d: "End-to-end coordination of villa renovations on the Côte d'Azur, from initial scoping through to final handover. Permits, planning, trades, snagging — all handled.", b: "From first sketch to final snag list." },

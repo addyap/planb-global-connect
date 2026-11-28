@@ -28,6 +28,7 @@ const sv = {
   services: {
     title: "Vad jag gör",
     subtitle: "Strukturerade tjänster för privatkunder, investerare och byggherrar.",
+    learnMore: "Läs mer",
     items: [
       { t: "Beställarrepresentation", d: "Jag agerar för din räkning genom hela projektet och styr arkitekter, entreprenörer och leverantörer så att du inte behöver vara på plats dagligen. Särskilt värdefullt för ägare utanför Frankrike.", b: "Ditt projekt, drivet på plats — utan flygresorna." },
       { t: "Styrning av villarenovering", d: "Komplett samordning av villarenoveringar på Côte d'Azur, från första genomgång till slutleverans. Tillstånd, planering, hantverkare, slutbesiktning — allt hanteras.", b: "Från första skiss till sista besiktningspunkt." },
