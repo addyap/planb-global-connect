@@ -1,6 +1,6 @@
 // Generates public/sitemap.xml. Runs via predev / prebuild hooks.
 import { execFileSync } from "child_process";
-import { writeFileSync } from "fs";
+import { existsSync, writeFileSync } from "fs";
 import { resolve } from "path";
 
 const BASE_URL = "https://www.planb-concept.com";
@@ -34,8 +34,16 @@ const git = (args: string[]) => {
     return "";
   }
 };
-// Fallbacks: a shallow CI clone may not reach a file's last commit → use the latest commit
-// date; no git at all → today.
+// Vercel builds from a shallow clone, where every file older than the cut-off looks like it
+// was last changed in the boundary commit. The committed sitemap was generated locally with
+// full history (predev/prebuild), so keep it rather than overwrite it with wrong dates.
+const OUT = resolve("public/sitemap.xml");
+if (git(["rev-parse", "--is-shallow-repository"]) === "true" && existsSync(OUT)) {
+  console.log("sitemap.xml kept as committed (shallow git clone, history incomplete)");
+  process.exit(0);
+}
+
+// No git at all → today.
 const fallback = git(["log", "-1", "--format=%cs"]) || new Date().toISOString().split("T")[0];
 const lastmodFor = (sources: string[]) => git(["log", "-1", "--format=%cs", "--", ...sources]) || fallback;
 
@@ -57,5 +65,5 @@ ${urls}
 </urlset>
 `;
 
-writeFileSync(resolve("public/sitemap.xml"), xml);
+writeFileSync(OUT, xml);
 console.log(`sitemap.xml written (${ROUTES.length} routes)`);
