@@ -59,7 +59,7 @@ const ROUTES: RouteMeta[] = [
     lang: "en",
     title: "Project Management Côte d'Azur | Plan B Concept",
     description:
-      "30+ years of on-the-ground experience. Fully bilingual English & French. Trusted guidance from first sketch to final handover.",
+      "Bilingual owner's representative and villa renovation project manager on the French Riviera, Var (83) & Alpes-Maritimes (06). 30+ years on the ground.",
     // Homepage JSON-LD graph already lives in index.html — don't duplicate it here.
   },
   {

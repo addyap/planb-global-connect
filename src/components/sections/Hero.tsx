@@ -38,11 +38,15 @@ export const Hero = () => {
       <div className="container relative">
         {/* Slide only, no fade: the headline is the LCP element and must paint at full opacity. */}
         <div className="max-w-4xl motion-safe:animate-in motion-safe:slide-in-from-bottom-6 motion-safe:duration-700">
-          <span className="inline-block font-display text-xs md:text-sm tracking-[0.3em] text-accent uppercase mb-5">
-            {t("hero.eyebrow")}
-          </span>
-          <h1 className="font-display text-[1.75rem] min-[400px]:text-[2rem] sm:text-5xl md:text-6xl leading-[1.08] font-bold mb-5 hyphens-auto [overflow-wrap:anywhere] sm:[overflow-wrap:normal] text-balance drop-shadow-[0_2px_20px_rgba(0,0,0,0.4)]">
-            {t("hero.title")}
+          {/* The eyebrow sits inside the H1 so its keywords ("Project management — Côte d'Azur")
+              count as part of the page's main heading. Visual output is unchanged. */}
+          <h1 className="font-display mb-5">
+            <span className="block text-xs md:text-sm tracking-[0.3em] text-accent uppercase font-normal leading-normal mb-5">
+              {t("hero.eyebrow")}
+            </span>{" "}
+            <span className="block text-[1.75rem] min-[400px]:text-[2rem] sm:text-5xl md:text-6xl leading-[1.08] font-bold hyphens-auto [overflow-wrap:anywhere] sm:[overflow-wrap:normal] text-balance drop-shadow-[0_2px_20px_rgba(0,0,0,0.4)]">
+              {t("hero.title")}
+            </span>
           </h1>
           <p className="text-base md:text-lg text-primary-foreground/90 max-w-2xl mb-8 leading-relaxed drop-shadow-md">
             {t("hero.subtitle")}
