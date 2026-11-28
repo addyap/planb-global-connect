@@ -104,7 +104,7 @@ export const LandingHero = ({
 };
 
 /** The article: H2 sections with paragraphs and optional bullet lists. */
-export const LandingBody = ({ sections }: { sections: ContentSection[] }) => (
+export const LandingBody = ({ sections, note }: { sections: ContentSection[]; note?: string }) => (
   <section className="py-16 md:py-24 bg-background">
     <div className="container max-w-3xl space-y-12">
       {sections.map((s, i) => (
@@ -127,6 +127,7 @@ export const LandingBody = ({ sections }: { sections: ContentSection[] }) => (
           )}
         </div>
       ))}
+      {note && <p className="border-t border-border pt-6 text-sm text-muted-foreground leading-relaxed">{note}</p>}
     </div>
   </section>
 );

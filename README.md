@@ -10,18 +10,19 @@ This is a Vite + React + React Router + i18next single-page app, deployed on Ver
 
 **One list of pages: [`src/site/pages.ts`](src/site/pages.ts).** The router (`src/App.tsx`), the build-time prerender, the sitemap, the 404 middleware and the hreflang tags are all generated from it. To add a page, add it there (plus its component and copy) and everything else follows.
 
-**URLs and languages.**
+**URLs and languages.** Four languages have their own indexed URLs: English (unprefixed), French (`/fr`), German (`/de`) and Dutch (`/nl`), all linked with hreflang. Slugs and folder names are localized (see `SERVICES`, `GUIDES` and `SEG` in `pages.ts`).
 
-| Pages | English URL | French URL |
-| --- | --- | --- |
-| Home, questionnaire | `/`, `/questionnaire` | `/fr`, `/fr/questionnaire` |
-| 6 service pages | `/services/<key>` | `/fr/services/<slug-fr>` |
-| 6 area pages | `/areas/<town>` | `/fr/secteurs/<town>` |
-| Legal (French only) | `/mentions-legales`, `/politique-de-confidentialite`, `/cgu` | — |
+| Pages | English | French | German | Dutch |
+| --- | --- | --- | --- | --- |
+| Home, questionnaire | `/`, `/questionnaire` | `/fr`, `/fr/questionnaire` | `/de`, `/de/fragebogen` | `/nl`, `/nl/vragenlijst` |
+| 6 services | `/services/…` | `/fr/services/…` | `/de/leistungen/…` | `/nl/diensten/…` |
+| 6 areas | `/areas/<town>` | `/fr/secteurs/<town>` | `/de/regionen/<town>` | `/nl/regios/<town>` |
+| Guides index + 4 guides | `/guides/…` | `/fr/guides/…` | `/de/ratgeber/…` | `/nl/gidsen/…` |
+| Legal (French only) | `/mentions-legales`, `/politique-de-confidentialite`, `/cgu` | | | |
 
-- `/fr/…` is always French. The unprefixed URLs are English for search engines; visitors whose browser is in one of the other UI languages (nl, de, sv, da, no, ru) still see the site in theirs, and French-speaking visitors are moved to the `/fr` twin (`src/main.tsx` on first load, `LanguageRouteSync` in `src/site/locale.tsx` afterwards). The language switcher moves between the two URLs.
-- Internal links go through `useLocalePath()` so `/fr` pages link to `/fr` pages.
-- Service/area copy lives in `src/i18n/pages/{en,fr}.ts` (EN and FR only — the other UI languages show the English text on those pages). Everything else is in `src/i18n/locales`.
+- A prefixed URL is always shown in its language. The unprefixed URLs are English for search engines; visitors whose browser is in Swedish, Danish, Norwegian or Russian still get the UI in theirs (page bodies of services/areas/guides stay English), and French, German or Dutch visitors are moved to their language's URL (`src/main.tsx` on first load, `LanguageRouteSync` in `src/site/locale.tsx` afterwards). The language switcher moves between URLs.
+- Internal links go through `useLocalePath()` so each language's pages link to the same language.
+- Copy: service/area pages in `src/i18n/pages/{en,fr,de,nl}.ts`, guides in `src/i18n/guides/{en,fr,de,nl}.ts` (bump `GUIDES_UPDATED` and the `updated` line when guides change), everything else in `src/i18n/locales`. Anthony works in English and French — the German and Dutch pages say so.
 
 **Head tags are written once.** Each page passes its title, description and JSON-LD to `<SEO>`. [`src/site/head.ts`](src/site/head.ts) turns that into the full tag set (description, robots, canonical, hreflang, Open Graph, Twitter, JSON-LD): the prerender writes it into the HTML, and `SEO.tsx` applies the same set in the browser on client-side navigation. Don't add per-page tags to `index.html`; it only holds the sitewide ones (Organization / WebSite / ProfessionalService JSON-LD, icons, hero preload).
 
@@ -39,7 +40,7 @@ This is a Vite + React + React Router + i18next single-page app, deployed on Ver
 
 ## Notable conventions
 
-- 8 UI languages; English and French are indexed (separate URLs, hreflang), the other 6 are auto-detected on the English URLs.
+- 8 UI languages; English, French, German and Dutch are indexed (separate URLs, hreflang), the other 4 are auto-detected on the English URLs.
 - All locales except EN are lazy-loaded via `i18next-resources-to-backend` (see `src/i18n/index.ts`).
 - Route-level code splitting via `React.lazy()` in `src/App.tsx`; the homepage import stays synchronous.
 - Form submissions (contact + questionnaire) `POST` to the `api/submit.ts` Vercel Function — there is no database. It checks the request is JSON, under 32 KB and from the site's own origin, the honeypot, a self-hosted proof-of-work challenge (`api/challenge.ts` + `api/_lib/challenge.ts`; the browser solves it while the visitor types, and its signed timestamp enforces a 3 s minimum fill time), email format and a per-IP rate limit. Link-stuffed messages still reach Anthony but are flagged « [Spam probable] » and get no confirmation email; confirmations are also capped at 2 per address per hour. No CAPTCHA and no third-party anti-spam service, by choice. It then sends two emails via Resend: the full submission to Anthony (always in French, every field listed, blanks marked « Non renseigné », answers translated to French) and a confirmation to the visitor in the language they used. The email is the only record. Templates are in `api/_lib/emails.ts`; field labels and options come from `src/i18n/locales`, so the emails follow any form change automatically. `middleware.ts` and the `vercel.json` rewrite both skip `/api/`.

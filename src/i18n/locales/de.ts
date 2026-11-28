@@ -1,4 +1,14 @@
 const de = {
+  seo: {
+    home: {
+      title: "Projektsteuerung an der Côte d'Azur | Plan B Concept",
+      description: "Bauherrenvertretung und Steuerung von Villa-Renovierungen an der französischen Riviera, Var (83) und Alpes-Maritimes (06). Englisch & Französisch, 30+ Jahre.",
+    },
+    questionnaire: {
+      title: "Projektfragebogen | Plan B Concept — Côte d'Azur",
+      description: "Beschreiben Sie Ihr Renovierungs-, Bau- oder Immobilienprojekt an der französischen Riviera. Anthony Gratton prüft Ihre Angaben und antwortet auf Englisch oder Französisch.",
+    },
+  },
   nav: { home: "Start", about: "Über mich", services: "Leistungen", questionnaire: "Fragebogen", area: "Region", contact: "Kontakt" },
   cta: { contact: "Kontakt", whatsapp: "WhatsApp", discuss: "Besprechen Sie Ihr Projekt — noch heute", changeLanguage: "Sprache ändern" },
   hero: {
@@ -163,6 +173,7 @@ const de = {
   },
   footer: {
     tagline: "Projektsteuerung & Baubegleitung — Côte d'Azur.",
+    guides: "Ratgeber",
     rights: "Alle Rechte vorbehalten.",
   },
   legal: {

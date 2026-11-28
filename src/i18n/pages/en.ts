@@ -16,6 +16,9 @@ const en: PagesCopy = {
     otherAreas: "Other areas I cover",
     communesTitle: "Communes covered",
     learnMore: "Read more",
+    guidesTitle: "Before you start",
+    guidesName: "Guides for owners",
+    guidesTeaser: "French permits, checking a builder, who does what on a project, and renovating from abroad.",
   },
 
   services: {

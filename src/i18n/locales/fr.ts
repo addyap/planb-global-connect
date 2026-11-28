@@ -180,6 +180,7 @@ const fr = {
   },
   footer: {
     tagline: "Coordination des Travaux & conseil en construction — Côte d'Azur.",
+    guides: "Guides",
     rights: "Tous droits réservés.",
   },
   legal: {

@@ -180,6 +180,7 @@ const en = {
   },
   footer: {
     tagline: "Project management & construction advisory — Côte d'Azur.",
+    guides: "Guides",
     rights: "All rights reserved.",
   },
   legal: {

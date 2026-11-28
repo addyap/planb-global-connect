@@ -1,10 +1,10 @@
 // Generates public/sitemap.xml from src/site/pages.ts. Runs via predev / prebuild hooks.
-// Each language version is its own <url>; bilingual pages list their EN/FR twins as
+// Each language version is its own <url>; multilingual pages list all their language twins as
 // xhtml:link alternates (the sitemap form of hreflang), matching the <link> tags in the HTML.
 import { execFileSync } from "child_process";
 import { existsSync, writeFileSync } from "fs";
 import { resolve } from "path";
-import { PAGES, SITE, isBilingual, type Lang } from "../src/site/pages";
+import { INDEXED_LANGS, PAGES, SITE, isMultilingual } from "../src/site/pages";
 
 const git = (args: string[]) => {
   try {
@@ -33,9 +33,9 @@ const lastmodFor = (sources: string[]) => {
 
 const urls = PAGES.flatMap((page) => {
   const lastmod = lastmodFor(page.sources);
-  const alternates = isBilingual(page)
+  const alternates = isMultilingual(page)
     ? [
-        ...(["en", "fr"] as Lang[]).map(
+        ...INDEXED_LANGS.map(
           (l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${page.paths[l]}"/>`
         ),
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${page.paths.en}"/>`,

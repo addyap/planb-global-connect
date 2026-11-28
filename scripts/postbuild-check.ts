@@ -3,15 +3,15 @@
  * page is missing or wrong. For every URL in src/site/pages.ts it checks that
  * dist/<route>/index.html exists and has:
  *   - exactly one <title>, unique across the site, and a meta description;
- *   - a canonical pointing at its own URL, and hreflang en/fr/x-default if bilingual;
- *   - the right <html lang> (fr under /fr and on the French-only legal pages);
+ *   - a canonical pointing at its own URL, and hreflang for every language + x-default;
+ *   - the right <html lang> (the URL's language; fr on the French-only legal pages);
  *   - the rendered page body (data-ssr-path on #root and exactly one <h1>).
  * Plus dist/404.html (noindex) and vercel.json at the repo root (Vercel reads it from
  * there, not from dist/).
  */
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { PAGES, SITE, isBilingual, type Lang } from "../src/site/pages";
+import { INDEXED_LANGS, PAGES, SITE, isMultilingual, type Lang } from "../src/site/pages";
 
 const root = process.cwd();
 let failed = false;
@@ -42,8 +42,8 @@ for (const page of PAGES) {
     titles.set(title, path);
     if (!/<meta name="description" content="[^"]{50,}"/.test(html)) fail(`${path}: meta description missing or too short`);
     if (!html.includes(`<link rel="canonical" href="${SITE}${path}"`)) fail(`${path}: canonical missing or wrong`);
-    if (isBilingual(page)) {
-      for (const hl of ["en", "fr", "x-default"]) {
+    if (isMultilingual(page)) {
+      for (const hl of [...INDEXED_LANGS, "x-default"]) {
         if (!html.includes(`hreflang="${hl}"`)) fail(`${path}: hreflang ${hl} missing`);
       }
     }

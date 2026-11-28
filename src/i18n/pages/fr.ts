@@ -16,6 +16,9 @@ const fr: PagesCopy = {
     otherAreas: "Autres secteurs",
     communesTitle: "Communes couvertes",
     learnMore: "En savoir plus",
+    guidesTitle: "Avant de vous lancer",
+    guidesName: "Guides pour propriétaires",
+    guidesTeaser: "Autorisations d'urbanisme, vérifier une entreprise, qui fait quoi sur un chantier, rénover depuis l'étranger.",
   },
 
   services: {

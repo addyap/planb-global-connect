@@ -4,7 +4,7 @@
 //     (what crawlers and social previews read on first byte);
 //   - src/components/SEO.tsx applies them to document.head on client-side navigation.
 // Every generated tag carries data-seo so the client can swap the whole set at once.
-import { SITE, findPage, isBilingual, type Lang } from "./pages";
+import { INDEXED_LANGS, SITE, findPage, isMultilingual } from "./pages";
 
 export const DEFAULT_OG_IMAGE = `${SITE}/og-image.png`;
 
@@ -26,17 +26,16 @@ type Tag =
   | { tag: "link"; attrs: Record<string, string> }
   | { tag: "script"; attrs: Record<string, string>; text: string };
 
-const OG_LOCALE: Record<string, string> = { en: "en_GB", fr: "fr_FR" };
+const OG_LOCALE: Record<string, string> = { en: "en_GB", fr: "fr_FR", de: "de_DE", nl: "nl_NL" };
 
-/** hreflang alternates for a bilingual page; empty for single-language pages. */
+/** hreflang alternates for a multilingual page; empty for single-language pages. */
 export const alternatesFor = (path: string): { hreflang: string; href: string }[] => {
   const hit = findPage(path);
-  if (!hit || !isBilingual(hit.page)) return [];
-  const { en, fr } = hit.page.paths as Record<Lang, string>;
+  if (!hit || !isMultilingual(hit.page)) return [];
+  const paths = hit.page.paths;
   return [
-    { hreflang: "en", href: `${SITE}${en}` },
-    { hreflang: "fr", href: `${SITE}${fr}` },
-    { hreflang: "x-default", href: `${SITE}${en}` },
+    ...INDEXED_LANGS.map((l) => ({ hreflang: l, href: `${SITE}${paths[l]}` })),
+    { hreflang: "x-default", href: `${SITE}${paths.en}` },
   ];
 };
 
@@ -65,9 +64,9 @@ export const headTags = (d: HeadData): Tag[] => {
     { tag: "meta", attrs: { property: "og:url", content: url } },
     { tag: "meta", attrs: { property: "og:type", content: d.type ?? "website" } },
     { tag: "meta", attrs: { property: "og:locale", content: ogLocale } },
-    ...(alternates.length
-      ? [{ tag: "meta", attrs: { property: "og:locale:alternate", content: ogLocale === "fr_FR" ? "en_GB" : "fr_FR" } } as Tag]
-      : []),
+    ...alternates
+      .filter((a) => OG_LOCALE[a.hreflang] && OG_LOCALE[a.hreflang] !== ogLocale)
+      .map((a): Tag => ({ tag: "meta", attrs: { property: "og:locale:alternate", content: OG_LOCALE[a.hreflang] } })),
     { tag: "meta", attrs: { property: "og:image", content: image } },
     { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
     { tag: "meta", attrs: { property: "og:image:height", content: "630" } },

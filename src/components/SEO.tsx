@@ -29,7 +29,8 @@ export const SEO = ({ title, description, path, type, image, noindex, jsonLd, ht
   const { i18n } = useTranslation();
   const collector = useContext(SeoCollectorContext);
   const pagePath = normalizePath(path ?? location.pathname);
-  const lang = htmlLang ?? (urlLang(pagePath) === "fr" ? "fr" : (i18n.resolvedLanguage ?? "en"));
+  const ul = urlLang(pagePath);
+  const lang = htmlLang ?? (ul && ul !== "en" ? ul : (i18n.resolvedLanguage ?? "en"));
   const head: HeadData = { title, description, path: pagePath, lang, noindex, type, image, jsonLd };
 
   if (collector) collector.head = head;

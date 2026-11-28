@@ -45,6 +45,10 @@ export type PagesCopy = {
     otherAreas: string;
     communesTitle: string;
     learnMore: string;
+    /** Link card to the guides index, shown on service pages. */
+    guidesTitle: string;
+    guidesName: string;
+    guidesTeaser: string;
   };
   services: Record<ServiceKey, ServiceContent>;
   areas: Record<AreaKey, AreaContent>;

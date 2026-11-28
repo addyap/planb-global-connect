@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import logo from "@/assets/logo-plan-b.webp";
 import { CONTACT } from "@/lib/contact";
+import { useLocalePath } from "@/site/locale";
 
 // Designer credit, in the page's language (English for the others).
 const CREDIT: Record<string, string> = {
@@ -17,6 +18,7 @@ const CREDIT: Record<string, string> = {
 
 export const Footer = () => {
   const { t, i18n } = useTranslation();
+  const lp = useLocalePath();
   const lang = (i18n.resolvedLanguage || i18n.language || "fr").slice(0, 2);
   return (
     <footer className="bg-primary text-primary-foreground py-8 border-t border-accent/20">
@@ -48,6 +50,8 @@ export const Footer = () => {
         </div>
       </div>
       <div className="container mt-3 pt-3 border-t border-accent/10 flex flex-wrap gap-x-5 gap-y-2 text-xs text-primary-foreground/85 justify-center">
+        <Link to={lp("guides")} className="inline-block py-1.5 hover:text-accent transition-colors">{t("footer.guides")}</Link>
+        <span className="text-primary-foreground/40" aria-hidden="true">|</span>
         <Link to="/mentions-legales" className="inline-block py-1.5 hover:text-accent transition-colors">Mentions légales</Link>
         <span className="text-primary-foreground/40" aria-hidden="true">|</span>
         <Link to="/politique-de-confidentialite" className="inline-block py-1.5 hover:text-accent transition-colors">Politique de confidentialité</Link>

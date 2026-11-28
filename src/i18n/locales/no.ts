@@ -170,6 +170,7 @@ const no = {
   },
   footer: {
     tagline: "Prosjektledelse & byggrådgivning — Côte d'Azur.",
+    guides: "Guider",
     rights: "Alle rettigheter forbeholdt.",
   },
   legal: {

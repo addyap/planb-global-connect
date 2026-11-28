@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { findPage, isBilingual, pathFor, urlLang, type Lang } from "./pages";
+import { findPage, isMultilingual, isPrefixedLang, pathFor, urlLang, type Lang } from "./pages";
 
 /**
  * Which language version internal links should point to: the URL's own language, or on
@@ -10,7 +10,8 @@ import { findPage, isBilingual, pathFor, urlLang, type Lang } from "./pages";
 export const useLinkLang = (): Lang => {
   const { pathname } = useLocation();
   const { i18n } = useTranslation();
-  return urlLang(pathname) ?? (i18n.resolvedLanguage === "fr" ? "fr" : "en");
+  const ui = i18n.resolvedLanguage;
+  return urlLang(pathname) ?? (isPrefixedLang(ui) ? ui : "en");
 };
 
 /** `lp("service:villa-renovation")`, `lp("home", "contact")` → the right URL for this page's language. */
@@ -21,8 +22,8 @@ export const useLocalePath = () => {
 
 /**
  * Keeps the UI language in line with the URL during client-side navigation:
- * /fr pages switch the UI to French; a French-speaking visitor who lands on the English URL
- * of a bilingual page is moved to its /fr twin. (First load is settled in main.tsx before
+ * /fr, /de and /nl pages switch the UI to their language; a visitor whose UI is one of those
+ * who lands on an English URL is moved to their language's twin. (First load is settled in main.tsx before
  * React renders, so this only acts on later navigations.)
  */
 export const LanguageRouteSync = () => {
@@ -35,11 +36,12 @@ export const LanguageRouteSync = () => {
   // switch straight back.
   useEffect(() => {
     const ul = urlLang(pathname);
-    if (ul === "fr" && i18n.resolvedLanguage !== "fr") {
-      i18n.changeLanguage("fr");
-    } else if (ul === "en" && i18n.resolvedLanguage === "fr") {
+    const ui = i18n.resolvedLanguage;
+    if (ul && ul !== "en" && ui !== ul) {
+      i18n.changeLanguage(ul);
+    } else if (ul === "en" && isPrefixedLang(ui)) {
       const hit = findPage(pathname);
-      if (hit && isBilingual(hit.page)) navigate(pathFor(hit.page.id, "fr") + search + hash, { replace: true });
+      if (hit && isMultilingual(hit.page)) navigate(pathFor(hit.page.id, ui) + search + hash, { replace: true });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);

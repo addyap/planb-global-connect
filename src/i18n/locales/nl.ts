@@ -1,4 +1,14 @@
 const nl = {
+  seo: {
+    home: {
+      title: "Projectbegeleiding aan de Côte d'Azur | Plan B Concept",
+      description: "Vertegenwoordiging van de opdrachtgever en begeleiding van villarenovaties aan de Franse Rivièra, Var (83) en Alpes-Maritimes (06). Engels & Frans, 30+ jaar.",
+    },
+    questionnaire: {
+      title: "Projectvragenlijst | Plan B Concept — Côte d'Azur",
+      description: "Beschrijf uw renovatie-, bouw- of vastgoedproject aan de Franse Rivièra. Anthony Gratton bekijkt uw gegevens en antwoordt in het Engels of Frans.",
+    },
+  },
   nav: { home: "Home", about: "Over mij", services: "Wat ik doe", questionnaire: "Vragenlijst", area: "Regio", contact: "Contact" },
   cta: { contact: "Contact", whatsapp: "WhatsApp", discuss: "Bespreek vandaag uw project", changeLanguage: "Taal wijzigen" },
   hero: {
@@ -163,6 +173,7 @@ const nl = {
   },
   footer: {
     tagline: "Projectmanagement & bouwadvies — Côte d'Azur.",
+    guides: "Gidsen",
     rights: "Alle rechten voorbehouden.",
   },
   legal: {

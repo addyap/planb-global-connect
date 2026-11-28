@@ -4,6 +4,8 @@
     <loc>https://www.planb-concept.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -13,6 +15,30 @@
     <loc>https://www.planb-concept.com/fr</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -22,6 +48,8 @@
     <loc>https://www.planb-concept.com/questionnaire</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/questionnaire"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/fragebogen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/vragenlijst"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/questionnaire"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -31,6 +59,30 @@
     <loc>https://www.planb-concept.com/fr/questionnaire</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/questionnaire"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/fragebogen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/vragenlijst"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/questionnaire"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/fragebogen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/fragebogen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/vragenlijst"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/questionnaire"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/vragenlijst</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/questionnaire"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/fragebogen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/vragenlijst"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/questionnaire"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -40,6 +92,8 @@
     <loc>https://www.planb-concept.com/services/owners-representative</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/owners-representative"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/representant-maitre-ouvrage"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauherrenvertretung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/vertegenwoordiging-opdrachtgever"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/owners-representative"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -49,6 +103,30 @@
     <loc>https://www.planb-concept.com/fr/services/representant-maitre-ouvrage</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/owners-representative"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/representant-maitre-ouvrage"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauherrenvertretung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/vertegenwoordiging-opdrachtgever"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/bauherrenvertretung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/representant-maitre-ouvrage"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauherrenvertretung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/vertegenwoordiging-opdrachtgever"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/vertegenwoordiging-opdrachtgever</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/representant-maitre-ouvrage"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauherrenvertretung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/vertegenwoordiging-opdrachtgever"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/owners-representative"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -58,6 +136,8 @@
     <loc>https://www.planb-concept.com/services/villa-renovation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/villa-renovation"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/renovation-villa"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/villa-renovierung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/villa-renovatie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/villa-renovation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -67,6 +147,30 @@
     <loc>https://www.planb-concept.com/fr/services/renovation-villa</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/villa-renovation"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/renovation-villa"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/villa-renovierung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/villa-renovatie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/villa-renovation"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/villa-renovierung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/villa-renovation"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/renovation-villa"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/villa-renovierung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/villa-renovatie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/villa-renovation"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/villa-renovatie</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/villa-renovation"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/renovation-villa"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/villa-renovierung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/villa-renovatie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/villa-renovation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -76,6 +180,8 @@
     <loc>https://www.planb-concept.com/services/new-build</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/new-build"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/construction-neuve"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/neubau"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/nieuwbouw"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/new-build"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -85,6 +191,30 @@
     <loc>https://www.planb-concept.com/fr/services/construction-neuve</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/new-build"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/construction-neuve"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/neubau"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/nieuwbouw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/new-build"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/neubau</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/new-build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/construction-neuve"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/neubau"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/nieuwbouw"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/new-build"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/nieuwbouw</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/new-build"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/construction-neuve"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/neubau"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/nieuwbouw"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/new-build"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -94,6 +224,8 @@
     <loc>https://www.planb-concept.com/services/construction-advisory</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/construction-advisory"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/conseil-construction"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauberatung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwadvies"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/construction-advisory"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -103,6 +235,30 @@
     <loc>https://www.planb-concept.com/fr/services/conseil-construction</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/construction-advisory"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/conseil-construction"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauberatung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwadvies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/construction-advisory"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/bauberatung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/construction-advisory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/conseil-construction"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauberatung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwadvies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/construction-advisory"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/bouwadvies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/construction-advisory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/conseil-construction"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauberatung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwadvies"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/construction-advisory"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -112,6 +268,8 @@
     <loc>https://www.planb-concept.com/services/site-monitoring</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/site-monitoring"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/suivi-de-chantier"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauueberwachung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwtoezicht"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/site-monitoring"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -121,6 +279,30 @@
     <loc>https://www.planb-concept.com/fr/services/suivi-de-chantier</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/site-monitoring"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/suivi-de-chantier"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauueberwachung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwtoezicht"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/site-monitoring"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/bauueberwachung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/site-monitoring"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/suivi-de-chantier"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauueberwachung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwtoezicht"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/site-monitoring"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/bouwtoezicht</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/site-monitoring"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/suivi-de-chantier"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/bauueberwachung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/bouwtoezicht"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/site-monitoring"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -130,6 +312,8 @@
     <loc>https://www.planb-concept.com/services/bilingual-liaison</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/bilingual-liaison"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/interface-bilingue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/sprachliche-vermittlung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/taalbemiddeling"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/bilingual-liaison"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -139,6 +323,30 @@
     <loc>https://www.planb-concept.com/fr/services/interface-bilingue</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/bilingual-liaison"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/interface-bilingue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/sprachliche-vermittlung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/taalbemiddeling"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/bilingual-liaison"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/leistungen/sprachliche-vermittlung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/bilingual-liaison"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/interface-bilingue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/sprachliche-vermittlung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/taalbemiddeling"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/bilingual-liaison"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/diensten/taalbemiddeling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/services/bilingual-liaison"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/services/interface-bilingue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/leistungen/sprachliche-vermittlung"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/diensten/taalbemiddeling"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/services/bilingual-liaison"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -148,6 +356,8 @@
     <loc>https://www.planb-concept.com/areas/saint-tropez</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/saint-tropez"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/saint-tropez"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/saint-tropez"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -157,6 +367,30 @@
     <loc>https://www.planb-concept.com/fr/secteurs/saint-tropez</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/saint-tropez"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/saint-tropez"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/saint-tropez</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/saint-tropez"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/saint-tropez</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/saint-tropez"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/saint-tropez"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/saint-tropez"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -166,6 +400,8 @@
     <loc>https://www.planb-concept.com/areas/cannes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/cannes"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/cannes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/cannes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/cannes"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/cannes"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -175,6 +411,30 @@
     <loc>https://www.planb-concept.com/fr/secteurs/cannes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/cannes"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/cannes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/cannes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/cannes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/cannes"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/cannes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/cannes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/cannes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/cannes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/cannes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/cannes"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/cannes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/cannes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/cannes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/cannes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/cannes"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/cannes"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -184,6 +444,8 @@
     <loc>https://www.planb-concept.com/areas/antibes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/antibes"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/antibes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/antibes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/antibes"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/antibes"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -193,6 +455,30 @@
     <loc>https://www.planb-concept.com/fr/secteurs/antibes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/antibes"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/antibes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/antibes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/antibes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/antibes"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/antibes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/antibes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/antibes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/antibes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/antibes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/antibes"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/antibes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/antibes"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/antibes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/antibes"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/antibes"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/antibes"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -202,6 +488,8 @@
     <loc>https://www.planb-concept.com/areas/nice</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/nice"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/nice"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/nice"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/nice"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/nice"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -211,6 +499,30 @@
     <loc>https://www.planb-concept.com/fr/secteurs/nice</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/nice"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/nice"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/nice"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/nice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/nice"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/nice</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/nice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/nice"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/nice"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/nice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/nice"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/nice</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/nice"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/nice"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/nice"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/nice"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/nice"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -220,6 +532,8 @@
     <loc>https://www.planb-concept.com/areas/mougins</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/mougins"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/mougins"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/mougins"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/mougins"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/mougins"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -229,6 +543,30 @@
     <loc>https://www.planb-concept.com/fr/secteurs/mougins</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/mougins"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/mougins"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/mougins"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/mougins"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/mougins"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/mougins</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/mougins"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/mougins"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/mougins"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/mougins"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/mougins"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/mougins</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/mougins"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/mougins"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/mougins"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/mougins"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/mougins"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -238,6 +576,8 @@
     <loc>https://www.planb-concept.com/areas/monaco</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/monaco"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/monaco"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/monaco"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/monaco"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/monaco"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -247,10 +587,254 @@
     <loc>https://www.planb-concept.com/fr/secteurs/monaco</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/monaco"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/monaco"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/monaco"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/monaco"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/monaco"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/regionen/monaco</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/monaco"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/monaco"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/monaco"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/monaco"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/monaco"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/regios/monaco</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/areas/monaco"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/secteurs/monaco"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/regionen/monaco"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/regios/monaco"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/areas/monaco"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/fr/guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/ratgeber</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/gidsen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/renover-un-bien-en-france-proprietaire-etranger"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/renovierung-in-frankreich-auslaendische-eigentuemer"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/renoveren-in-frankrijk-buitenlandse-eigenaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/fr/guides/renover-un-bien-en-france-proprietaire-etranger</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/renover-un-bien-en-france-proprietaire-etranger"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/renovierung-in-frankreich-auslaendische-eigentuemer"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/renoveren-in-frankrijk-buitenlandse-eigenaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/ratgeber/renovierung-in-frankreich-auslaendische-eigentuemer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/renover-un-bien-en-france-proprietaire-etranger"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/renovierung-in-frankreich-auslaendische-eigentuemer"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/renoveren-in-frankrijk-buitenlandse-eigenaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/gidsen/renoveren-in-frankrijk-buitenlandse-eigenaar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/renover-un-bien-en-france-proprietaire-etranger"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/renovierung-in-frankreich-auslaendische-eigentuemer"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/renoveren-in-frankrijk-buitenlandse-eigenaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/renovating-property-in-france-foreign-owner"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/guides/french-planning-permission-explained</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/permis-de-construire-ou-declaration-prealable"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/baugenehmigung-in-frankreich"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/bouwvergunning-in-frankrijk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/fr/guides/permis-de-construire-ou-declaration-prealable</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/permis-de-construire-ou-declaration-prealable"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/baugenehmigung-in-frankreich"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/bouwvergunning-in-frankrijk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/ratgeber/baugenehmigung-in-frankreich</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/permis-de-construire-ou-declaration-prealable"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/baugenehmigung-in-frankreich"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/bouwvergunning-in-frankrijk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/gidsen/bouwvergunning-in-frankrijk</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/permis-de-construire-ou-declaration-prealable"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/baugenehmigung-in-frankreich"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/bouwvergunning-in-frankrijk"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/french-planning-permission-explained"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/guides/how-to-check-a-french-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/comment-verifier-une-entreprise-du-batiment"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/franzoesische-handwerker-pruefen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/franse-aannemer-controleren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/fr/guides/comment-verifier-une-entreprise-du-batiment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/comment-verifier-une-entreprise-du-batiment"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/franzoesische-handwerker-pruefen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/franse-aannemer-controleren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/ratgeber/franzoesische-handwerker-pruefen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/comment-verifier-une-entreprise-du-batiment"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/franzoesische-handwerker-pruefen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/franse-aannemer-controleren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/gidsen/franse-aannemer-controleren</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/comment-verifier-une-entreprise-du-batiment"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/franzoesische-handwerker-pruefen"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/franse-aannemer-controleren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/how-to-check-a-french-builder"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/architecte-maitre-doeuvre-maitre-douvrage-delegue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/architekt-maitre-doeuvre-bauherrenvertreter"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/architect-maitre-doeuvre-bouwbegeleider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/fr/guides/architecte-maitre-doeuvre-maitre-douvrage-delegue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/architecte-maitre-doeuvre-maitre-douvrage-delegue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/architekt-maitre-doeuvre-bauherrenvertreter"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/architect-maitre-doeuvre-bouwbegeleider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/de/ratgeber/architekt-maitre-doeuvre-bauherrenvertreter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/architecte-maitre-doeuvre-maitre-douvrage-delegue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/architekt-maitre-doeuvre-bauherrenvertreter"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/architect-maitre-doeuvre-bouwbegeleider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.planb-concept.com/nl/gidsen/architect-maitre-doeuvre-bouwbegeleider</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.planb-concept.com/fr/guides/architecte-maitre-doeuvre-maitre-douvrage-delegue"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.planb-concept.com/de/ratgeber/architekt-maitre-doeuvre-bauherrenvertreter"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.planb-concept.com/nl/gidsen/architect-maitre-doeuvre-bouwbegeleider"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.planb-concept.com/guides/architect-maitre-doeuvre-owners-representative"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.planb-concept.com/mentions-legales</loc>

@@ -13,25 +13,26 @@ import "@fontsource/orbitron/800.css";
 import "./index.css";
 import i18n, { i18nReady } from "./i18n";
 import { ErrorBoundary } from "./components/ErrorBoundary.tsx";
-import { findPage, isBilingual, normalizePath, pathFor, urlLang } from "./site/pages";
+import { findPage, isMultilingual, isPrefixedLang, normalizePath, pathFor, urlLang } from "./site/pages";
 
 async function start() {
   const rootEl = document.getElementById("root");
   if (!rootEl) return;
 
   // Settle the language before React's first render, so the first paint is already right:
-  //   /fr/...                         → French;
-  //   English URL, French visitor     → move to the /fr twin (no reload: React hasn't started);
-  //   otherwise                       → the visitor's detected language (en, nl, de, …).
+  //   /fr, /de, /nl/...                    → that language;
+  //   English URL, fr/de/nl visitor        → move to their language's twin (no reload: React hasn't started);
+  //   otherwise                            → the visitor's detected language (en, sv, da, no, ru).
   await i18nReady;
   let path = normalizePath(location.pathname);
   const ul = urlLang(path);
-  if (ul === "fr") {
-    await i18n.changeLanguage("fr");
-  } else if (ul === "en" && i18n.resolvedLanguage === "fr") {
+  const detected = i18n.resolvedLanguage;
+  if (isPrefixedLang(ul ?? undefined)) {
+    await i18n.changeLanguage(ul!);
+  } else if (ul === "en" && isPrefixedLang(detected)) {
     const hit = findPage(path)!;
-    if (isBilingual(hit.page)) {
-      path = pathFor(hit.page.id, "fr");
+    if (isMultilingual(hit.page)) {
+      path = pathFor(hit.page.id, detected);
       history.replaceState(history.state, "", path + location.search + location.hash);
     }
   }

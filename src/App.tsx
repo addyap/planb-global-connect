@@ -12,6 +12,8 @@ import Index from "./pages/Index.tsx";
 const QuestionnairePage = lazy(() => import("./pages/QuestionnairePage.tsx"));
 const ServicePage = lazy(() => import("./pages/ServicePage.tsx"));
 const AreaPage = lazy(() => import("./pages/AreaPage.tsx"));
+const GuidesPage = lazy(() => import("./pages/GuidesPage.tsx"));
+const GuidePage = lazy(() => import("./pages/GuidePage.tsx"));
 const MentionsLegales = lazy(() => import("./pages/MentionsLegales.tsx"));
 const PolitiqueConfidentialite = lazy(() => import("./pages/PolitiqueConfidentialite.tsx"));
 const CGU = lazy(() => import("./pages/CGU.tsx"));
@@ -33,6 +35,10 @@ const elementFor = (page: PageDef): ReactNode => {
       return <ServicePage serviceKey={page.key!} />;
     case "area":
       return <AreaPage areaKey={page.key!} />;
+    case "guides":
+      return <GuidesPage />;
+    case "guide":
+      return <GuidePage guideKey={page.key!} />;
     case "legal": {
       const Legal = LEGAL[page.id];
       return <Legal />;

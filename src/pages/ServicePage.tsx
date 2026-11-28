@@ -68,6 +68,10 @@ const ServicePage = ({ serviceKey }: { serviceKey: string }) => {
         }))}
       />
       <LandingLinks
+        title={copy.ui.guidesTitle}
+        links={[{ to: lp("guides"), name: copy.ui.guidesName, text: copy.ui.guidesTeaser }]}
+      />
+      <LandingLinks
         title={copy.ui.areasTitle}
         links={AREAS.map((a) => ({ to: lp(`area:${a}`), name: copy.areas[a].name }))}
       />
