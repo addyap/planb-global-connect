@@ -332,13 +332,20 @@ const en: PagesCopy = {
     "saint-tropez": {
       name: "Saint-Tropez",
       teaser: "Saint-Tropez, Ramatuelle, Gassin, Grimaud and the Gulf.",
-      metaTitle: "Villa Renovation & Project Management Saint-Tropez | Plan B Concept",
+      metaTitle: "Villa & Home Renovation Saint-Tropez | Plan B Concept",
       metaDescription:
-        "Owner's representative and villa renovation management in Saint-Tropez, Ramatuelle, Gassin, Grimaud and Sainte-Maxime. Bilingual EN/FR, based in the Var.",
-      h1: "Project management in Saint-Tropez and the Gulf",
+        "Villa, home and apartment renovation in Saint-Tropez, Ramatuelle, Gassin and Grimaud, managed for you by an independent, bilingual owner's representative.",
+      h1: "Villa and home renovation in Saint-Tropez and the Gulf",
       lead:
         "I'm based in the Var, and the Saint-Tropez peninsula is home ground. I manage villa renovations and new builds for owners in Saint-Tropez, Ramatuelle, Gassin, Grimaud and around the Gulf, especially those who live abroad for most of the year.",
       sections: [
+        {
+          h: "Villas, houses and apartments around the Gulf",
+          p: [
+            "I manage full renovations, interior refits, extensions and new houses, from the old town of Saint-Tropez to the hills of Ramatuelle, Gassin and Grimaud. An apartment in the centre is mostly a question of access, neighbours and co-ownership rules. A villa on the peninsula brings in planning, the garden and the pool.",
+            "I'm not a building company. I represent you: I help you choose the contractors, compare their quotes and coordinate them on site, whether you are renovating a home or building one.",
+          ],
+        },
         {
           h: "Working around the season",
           p: [
@@ -364,13 +371,19 @@ const en: PagesCopy = {
     cannes: {
       name: "Cannes",
       teaser: "Cannes, Le Cannet, Mandelieu-la-Napoule and Théoule-sur-Mer.",
-      metaTitle: "Villa Renovation & Project Management Cannes | Plan B Concept",
+      metaTitle: "Villa, Home & Apartment Renovation Cannes | Plan B Concept",
       metaDescription:
-        "Independent owner's representative for villa and apartment renovations in Cannes, Le Cannet, Mandelieu and Théoule. Bilingual English-French project management.",
-      h1: "Project management in Cannes",
+        "Home renovation in Cannes, Le Cannet, Mandelieu and Théoule: villas, houses and apartments, managed by an independent owner's representative in English or French.",
+      h1: "Villa, home and apartment renovation in Cannes",
       lead:
         "From apartments on the Croisette to villas in the hills above the bay, I manage renovations and builds in and around Cannes for owners who want their project run properly, in English or French.",
       sections: [
+        {
+          h: "Renovating or building a home in Cannes",
+          p: [
+            "I manage apartment refurbishments, house and villa renovations, extensions and house construction in Cannes, Le Cannet, Mandelieu and Théoule. I'm independent of the builders: I compare their quotes line by line, check their insurance and follow their work on your behalf.",
+          ],
+        },
         {
           h: "Villas and apartments",
           p: [
@@ -396,13 +409,20 @@ const en: PagesCopy = {
     antibes: {
       name: "Antibes & Cap d'Antibes",
       teaser: "Antibes, Juan-les-Pins, Cap d'Antibes, Biot and Vallauris.",
-      metaTitle: "Villa Renovation Antibes & Cap d'Antibes | Plan B Concept",
+      metaTitle: "Home & Villa Renovation Antibes, Cap d'Antibes | Plan B Concept",
       metaDescription:
-        "Villa renovation and new build management in Antibes, Cap d'Antibes, Juan-les-Pins and Biot. Independent, bilingual owner's representative on the Riviera.",
-      h1: "Project management in Antibes and Cap d'Antibes",
+        "Home and villa renovation, extensions and house construction in Antibes, Cap d'Antibes, Juan-les-Pins and Biot, managed by a bilingual owner's representative.",
+      h1: "Villa renovation and house construction in Antibes and Cap d'Antibes",
       lead:
         "I manage renovations and new builds across Antibes, from the villas of the Cap to properties in Juan-les-Pins and the hills of Biot, acting for owners who need a reliable person on site.",
       sections: [
+        {
+          h: "Home renovation, extension or new house",
+          p: [
+            "In Antibes I manage three kinds of project: renovating a villa, house or apartment; extending an existing home; and building a new house. In each case I start with the same questions — what the local plan (PLU) allows, what the property's condition really is and what budget is realistic — before any contractor is chosen.",
+            "I don't build myself and I don't sell building work. I represent you with the architect and the contractors, from the first quotes to handover.",
+          ],
+        },
         {
           h: "Projects on the Cap",
           p: [
@@ -428,13 +448,19 @@ const en: PagesCopy = {
     nice: {
       name: "Nice & the eastern Riviera",
       teaser: "Nice, Villefranche, Cap Ferrat, Beaulieu, Èze and Menton.",
-      metaTitle: "Renovation Project Management Nice & Cap Ferrat | Plan B Concept",
+      metaTitle: "Villa & Apartment Renovation Nice, Cap Ferrat | Plan B Concept",
       metaDescription:
-        "Owner's representative for renovations in Nice, Villefranche-sur-Mer, Saint-Jean-Cap-Ferrat, Beaulieu, Èze and Menton. Bilingual project management on the Riviera.",
-      h1: "Project management in Nice and the eastern Riviera",
+        "Villa, home and apartment renovation in Nice, Villefranche, Saint-Jean-Cap-Ferrat, Beaulieu, Èze and Menton, managed for you in English and French.",
+      h1: "Villa and apartment renovation in Nice and on Cap Ferrat",
       lead:
-        "From apartments in central Nice to villas on Cap Ferrat and the hillsides above Èze and Villefranche, I manage renovations for owners across the eastern Riviera.",
+        "From apartments in central Nice to villas on Cap Ferrat and the hillsides above Èze and Villefranche, I manage home renovations for owners across the eastern Riviera.",
       sections: [
+        {
+          h: "Which projects I manage",
+          p: [
+            "Refurbishing an apartment in Nice, renovating a villa on Cap Ferrat, coordinating the trades on a house in Villefranche or Èze: I act for the owner, alongside the architect when the project needs one. I prepare the scope, compare the contractors' quotes, coordinate the trades and check the work until handover.",
+          ],
+        },
         {
           h: "City apartments and hillside villas",
           p: [
@@ -460,13 +486,20 @@ const en: PagesCopy = {
     mougins: {
       name: "Mougins, Valbonne & Grasse",
       teaser: "The hills behind Cannes: Mougins, Valbonne, Grasse and Mouans-Sartoux.",
-      metaTitle: "Villa Renovation Mougins, Valbonne & Grasse | Plan B Concept",
+      metaTitle: "Home & Villa Renovation Mougins, Valbonne | Plan B Concept",
       metaDescription:
-        "Renovation and new build project management for villas and bastides in Mougins, Valbonne, Grasse, Opio and Mouans-Sartoux. Bilingual English-French.",
-      h1: "Project management in Mougins, Valbonne and Grasse",
+        "House construction, home and villa renovation and extensions in Mougins, Valbonne, Grasse, Opio and Mouans-Sartoux. Independent, bilingual project management.",
+      h1: "Villa renovation and house construction in Mougins, Valbonne and Grasse",
       lead:
         "In the hills behind Cannes, I manage renovations of villas, mas and bastides, and new builds on larger plots, for owners in Mougins, Valbonne, Grasse and the surrounding villages.",
       sections: [
+        {
+          h: "Building, extending or renovating a house",
+          p: [
+            "For house construction in Mougins or Valbonne, I start with the plot: what the local plan (PLU) allows, access, slope, soil and services. For a home renovation or an extension, I start with the condition of the existing house and how the new part will connect to it.",
+            "I'm not a house builder. I represent you, put the team together and coordinate the architect, the engineers and the contractors, with quotes you can compare like for like.",
+          ],
+        },
         {
           h: "Larger plots, different projects",
           p: [
@@ -495,7 +528,7 @@ const en: PagesCopy = {
       metaTitle: "Renovation Project Management Monaco | Plan B Concept",
       metaDescription:
         "Owner's representative for apartment and villa renovations in Monaco, Beausoleil, Cap-d'Ail and Roquebrune-Cap-Martin. Bilingual project management, EN/FR.",
-      h1: "Project management in Monaco",
+      h1: "Renovation project management in Monaco",
       lead:
         "I represent owners renovating apartments and villas in Monaco and the neighbouring French communes, where space is tight, rules are strict and every week of works counts.",
       sections: [

@@ -21,6 +21,27 @@ export const useLocalePath = () => {
 };
 
 /**
+ * Switches the UI language and moves to the matching URL. `fallbackHome` sends visitors on
+ * single-language pages (legal, 404) to the homepage in the chosen language.
+ */
+export const useSwitchLanguage = () => {
+  const { i18n } = useTranslation();
+  const location = useLocation();
+  const navigate = useNavigate();
+  return async (code: string, { fallbackHome = false } = {}) => {
+    const hit = findPage(location.pathname);
+    // Language first, then URL: LanguageRouteSync would otherwise send the visitor back.
+    await i18n.changeLanguage(code);
+    const target = isPrefixedLang(code) ? code : "en";
+    if (!hit || !isMultilingual(hit.page)) {
+      if (fallbackHome) navigate(pathFor("home", target));
+      return;
+    }
+    if (urlLang(location.pathname) !== target) navigate(pathFor(hit.page.id, target) + location.hash);
+  };
+};
+
+/**
  * Keeps the UI language in line with the URL during client-side navigation:
  * /fr, /de and /nl pages switch the UI to their language; a visitor whose UI is one of those
  * who lands on an English URL is moved to their language's twin. (First load is settled in main.tsx before

@@ -1,7 +1,7 @@
 const en = {
   seo: {
     home: {
-      title: "Project Management Côte d'Azur | Plan B Concept",
+      title: "Plan B Concept | Project Management Côte d'Azur",
       description: "Bilingual owner's representative and villa renovation project manager on the French Riviera, Var (83) & Alpes-Maritimes (06). 30+ years on the ground.",
     },
     questionnaire: {

@@ -1,8 +1,11 @@
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import logo from "@/assets/logo-plan-b.webp";
 import { CONTACT } from "@/lib/contact";
-import { useLocalePath } from "@/site/locale";
+import { useLocalePath, useSwitchLanguage } from "@/site/locale";
+import { INDEXED_LANGS, findPage, isMultilingual, pathFor, type Lang } from "@/site/pages";
+
+const LANG_NAMES: Record<Lang, string> = { en: "English", fr: "Français", de: "Deutsch", nl: "Nederlands" };
 
 // Designer credit, in the page's language (English for the others).
 const CREDIT: Record<string, string> = {
@@ -19,6 +22,10 @@ const CREDIT: Record<string, string> = {
 export const Footer = () => {
   const { t, i18n } = useTranslation();
   const lp = useLocalePath();
+  const { pathname } = useLocation();
+  const switchLanguage = useSwitchLanguage();
+  const hit = findPage(pathname);
+  const pageId = hit && isMultilingual(hit.page) ? hit.page.id : "home";
   const lang = (i18n.resolvedLanguage || i18n.language || "fr").slice(0, 2);
   return (
     <footer className="bg-primary text-primary-foreground py-8 border-t border-accent/20">
@@ -49,6 +56,26 @@ export const Footer = () => {
           © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Plan B Concept. {t("footer.rights")}
         </div>
       </div>
+      {/* Real links between the language versions: the header's menu is script-only, so without
+          these crawlers find /fr, /de and /nl through the sitemap and hreflang alone. */}
+      <nav aria-label={t("cta.changeLanguage")} className="container mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs text-primary-foreground/85 justify-center">
+        {INDEXED_LANGS.map((l) => (
+          <a
+            key={l}
+            href={pathFor(pageId, l)}
+            hrefLang={l}
+            lang={l}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+              e.preventDefault();
+              switchLanguage(l, { fallbackHome: true });
+            }}
+            className="inline-block py-1.5 hover:text-accent transition-colors"
+          >
+            {LANG_NAMES[l]}
+          </a>
+        ))}
+      </nav>
       <div className="container mt-3 pt-3 border-t border-accent/10 flex flex-wrap gap-x-5 gap-y-2 text-xs text-primary-foreground/85 justify-center">
         <Link to={lp("guides")} className="inline-block py-1.5 hover:text-accent transition-colors">{t("footer.guides")}</Link>
         <span className="text-primary-foreground/40" aria-hidden="true">|</span>

@@ -7,24 +7,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Globe, Check, ChevronDown } from "lucide-react";
-import { useLocation, useNavigate } from "react-router-dom";
-import { findPage, isMultilingual, isPrefixedLang, pathFor, urlLang } from "@/site/pages";
+import { useSwitchLanguage } from "@/site/locale";
 
 export const LanguageSwitcher = () => {
   const { t, i18n } = useTranslation();
-  const location = useLocation();
-  const navigate = useNavigate();
+  const choose = useSwitchLanguage();
   const current = LANGUAGES.find((l) => l.code === i18n.resolvedLanguage) ?? LANGUAGES[0];
 
-  // French, German and Dutch have their own URLs (/fr, /de, /nl); the other languages use the
-  // unprefixed English URLs. Switching moves to the matching URL when it differs.
-  const choose = async (code: string) => {
-    const hit = findPage(location.pathname);
-    await i18n.changeLanguage(code);
-    if (!hit || !isMultilingual(hit.page)) return;
-    const target = isPrefixedLang(code) ? code : "en";
-    if (urlLang(location.pathname) !== target) navigate(pathFor(hit.page.id, target) + location.hash);
-  };
   return (
     <DropdownMenu>
       <DropdownMenuTrigger

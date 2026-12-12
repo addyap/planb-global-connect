@@ -20,7 +20,7 @@ This is a Vite + React + React Router + i18next single-page app, deployed on Ver
 | Guides index + 4 guides | `/guides/…` | `/fr/guides/…` | `/de/ratgeber/…` | `/nl/gidsen/…` |
 | Legal (French only) | `/mentions-legales`, `/politique-de-confidentialite`, `/cgu` | | | |
 
-- A prefixed URL is always shown in its language. The unprefixed URLs are English for search engines; visitors whose browser is in Swedish, Danish, Norwegian or Russian still get the UI in theirs (page bodies of services/areas/guides stay English), and French, German or Dutch visitors are moved to their language's URL (`src/main.tsx` on first load, `LanguageRouteSync` in `src/site/locale.tsx` afterwards). The language switcher moves between URLs.
+- A prefixed URL is always shown in its language. The unprefixed URLs are English for search engines; visitors whose browser is in Swedish, Danish, Norwegian or Russian still get the UI in theirs (page bodies of services/areas/guides stay English), and French, German or Dutch visitors are moved to their language's URL (`src/main.tsx` on first load, `LanguageRouteSync` in `src/site/locale.tsx` afterwards). The language switcher moves between URLs. The footer also links to each language version with plain `<a href>` links, so crawlers can follow them.
 - Internal links go through `useLocalePath()` so each language's pages link to the same language.
 - Copy: service/area pages in `src/i18n/pages/{en,fr,de,nl}.ts`, guides in `src/i18n/guides/{en,fr,de,nl}.ts` (bump `GUIDES_UPDATED` and the `updated` line when guides change), everything else in `src/i18n/locales`. Anthony works in English and French — the German and Dutch pages say so.
 

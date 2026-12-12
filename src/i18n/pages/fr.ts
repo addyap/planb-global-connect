@@ -183,12 +183,12 @@ const fr: PagesCopy = {
     "construction-advisory": {
       name: "Conseil en construction",
       teaser: "Un avis indépendant avant d'acheter, de signer ou de choisir une entreprise.",
-      metaTitle: "Conseil en construction et devis Côte d'Azur | Plan B Concept",
+      metaTitle: "Conseil en construction Côte d'Azur | Plan B Concept",
       metaDescription:
-        "Conseil indépendant en construction sur la Côte d'Azur : faisabilité avant achat, analyse de devis, choix d'entreprises et second avis sur un projet existant.",
-      h1: "Conseil indépendant en construction sur la Côte d'Azur",
+        "Consultant en construction indépendant sur la Côte d'Azur : conseil avant achat, faisabilité, analyse de devis, choix des entreprises et second avis.",
+      h1: "Conseil en construction sur la Côte d'Azur",
       lead:
-        "Certaines des erreurs les plus coûteuses se commettent avant le début des travaux. Je vous donne un avis indépendant et concret avant d'acheter un bien, de signer un devis ou de vous engager avec une entreprise.",
+        "Certaines des erreurs les plus coûteuses se commettent avant le début des travaux. Consultant en construction indépendant, je vous donne un avis concret avant d'acheter un bien, de signer un devis ou de vous engager avec une entreprise.",
       sections: [
         {
           h: "Quand demander conseil",
@@ -204,6 +204,12 @@ const fr: PagesCopy = {
           p: [
             "Une visite si nécessaire, l'analyse des documents dont vous disposez — plans, devis, contrats, rapports — et une synthèse écrite claire, en français ou en anglais : ce qui est solide, ce qui est risqué, ce que je changerais et les questions à poser aux intervenants.",
             "Le conseil est indépendant : aucune commission des entreprises ou fournisseurs, le seul intérêt que je représente est le vôtre.",
+          ],
+        },
+        {
+          h: "Un consultant indépendant, pas un grand cabinet",
+          p: [
+            "Vous cherchez un cabinet de conseil en construction ? Avec moi, vous avez un seul interlocuteur : c'est moi qui visite, analyse et vous réponds. Mon conseil couvre la construction, la rénovation et l'achat immobilier quand des travaux sont à prévoir.",
           ],
         },
         {
@@ -332,13 +338,20 @@ const fr: PagesCopy = {
     "saint-tropez": {
       name: "Saint-Tropez",
       teaser: "Saint-Tropez, Ramatuelle, Gassin, Grimaud et le golfe.",
-      metaTitle: "Rénovation de villa à Saint-Tropez | Plan B Concept",
+      metaTitle: "Rénovation de villa et maison à Saint-Tropez | Plan B Concept",
       metaDescription:
-        "Maître d'ouvrage délégué et pilotage de rénovation de villa à Saint-Tropez, Ramatuelle, Gassin, Grimaud et Sainte-Maxime. Bilingue, basé dans le Var.",
-      h1: "Pilotage de projets à Saint-Tropez et dans le golfe",
+        "Rénovation de villa, maison et appartement à Saint-Tropez, Ramatuelle, Gassin et Grimaud, pilotée pour vous par un maître d'ouvrage délégué indépendant.",
+      h1: "Rénovation de villa, maison et appartement à Saint-Tropez et dans le golfe",
       lead:
         "Installé dans le Var, je connais bien la presqu'île de Saint-Tropez. Je pilote rénovations et constructions neuves pour des propriétaires à Saint-Tropez, Ramatuelle, Gassin, Grimaud et autour du golfe, en particulier ceux qui vivent à l'étranger une grande partie de l'année.",
       sections: [
+        {
+          h: "Villas, maisons et appartements du golfe",
+          p: [
+            "Je pilote des rénovations complètes, des réaménagements intérieurs, des extensions et des constructions neuves, du vieux Saint-Tropez aux collines de Ramatuelle, Gassin et Grimaud. Rénover un appartement dans le centre, c'est surtout gérer l'accès, le voisinage et la copropriété. Rénover une villa sur la presqu'île, c'est aussi composer avec l'urbanisme, le jardin et la piscine.",
+            "Je ne suis ni constructeur ni entreprise de travaux. Je vous représente : je vous aide à choisir les entreprises, je compare leurs devis et je les coordonne sur le chantier.",
+          ],
+        },
         {
           h: "Composer avec la saison",
           p: [
@@ -366,11 +379,17 @@ const fr: PagesCopy = {
       teaser: "Cannes, Le Cannet, Mandelieu-la-Napoule et Théoule-sur-Mer.",
       metaTitle: "Rénovation de villa et d'appartement à Cannes | Plan B Concept",
       metaDescription:
-        "Maître d'ouvrage délégué indépendant pour la rénovation de villas et d'appartements à Cannes, Le Cannet, Mandelieu et Théoule. Pilotage bilingue.",
-      h1: "Pilotage de projets à Cannes",
+        "Rénovation de villa, maison et appartement à Cannes, Le Cannet, Mandelieu et Théoule, pilotée par un maître d'ouvrage délégué indépendant et bilingue.",
+      h1: "Rénovation de villa, maison et appartement à Cannes",
       lead:
         "Des appartements de la Croisette aux villas sur les hauteurs de la baie, je pilote rénovations et constructions à Cannes et alentour, pour des propriétaires qui veulent un projet bien mené, en français ou en anglais.",
       sections: [
+        {
+          h: "Rénover ou construire à Cannes",
+          p: [
+            "Je pilote la rénovation d'appartements, de maisons et de villas, les extensions et la construction de maisons à Cannes, au Cannet, à Mandelieu et à Théoule. Je suis indépendant des constructeurs et des entreprises : je compare leurs devis poste par poste, vérifie leurs assurances et suis leurs travaux pour votre compte.",
+          ],
+        },
         {
           h: "Villas et appartements",
           p: [
@@ -398,11 +417,18 @@ const fr: PagesCopy = {
       teaser: "Antibes, Juan-les-Pins, Cap d'Antibes, Biot et Vallauris.",
       metaTitle: "Rénovation de villa Antibes et Cap d'Antibes | Plan B Concept",
       metaDescription:
-        "Pilotage de rénovation et de construction de villa à Antibes, Cap d'Antibes, Juan-les-Pins et Biot. Maître d'ouvrage délégué indépendant et bilingue.",
-      h1: "Pilotage de projets à Antibes et au Cap d'Antibes",
+        "Rénovation de villa, maison et appartement, extension et construction à Antibes, Cap d'Antibes, Juan-les-Pins et Biot. Maître d'ouvrage délégué bilingue.",
+      h1: "Rénovation et construction de villa à Antibes et au Cap d'Antibes",
       lead:
         "Je pilote rénovations et constructions neuves sur tout Antibes, des villas du Cap aux propriétés de Juan-les-Pins et des collines de Biot, pour des propriétaires qui ont besoin d'un relais fiable sur place.",
       sections: [
+        {
+          h: "Rénovation, extension ou construction",
+          p: [
+            "À Antibes, je pilote trois types de projets : la rénovation d'une villa, d'une maison ou d'un appartement, l'extension d'une maison existante et la construction d'une villa neuve. Je commence toujours par les mêmes questions — ce que le PLU autorise, l'état réel du bien, le budget réaliste — avant de choisir la moindre entreprise.",
+            "Je ne suis pas constructeur et je ne vends pas de travaux. Je vous représente auprès de l'architecte et des entreprises, des premiers devis à la réception.",
+          ],
+        },
         {
           h: "Les projets du Cap",
           p: [
@@ -428,13 +454,19 @@ const fr: PagesCopy = {
     nice: {
       name: "Nice et la Riviera est",
       teaser: "Nice, Villefranche, Cap Ferrat, Beaulieu, Èze et Menton.",
-      metaTitle: "Pilotage de rénovation Nice et Cap Ferrat | Plan B Concept",
+      metaTitle: "Rénovation de villa et appartement Nice, Cap Ferrat | Plan B Concept",
       metaDescription:
-        "Maître d'ouvrage délégué pour vos rénovations à Nice, Villefranche-sur-Mer, Saint-Jean-Cap-Ferrat, Beaulieu, Èze et Menton. Pilotage bilingue.",
-      h1: "Pilotage de projets à Nice et sur la Riviera est",
+        "Rénovation de villa, maison et appartement à Nice, Villefranche-sur-Mer, Saint-Jean-Cap-Ferrat, Beaulieu, Èze et Menton. Pilotage indépendant et bilingue.",
+      h1: "Rénovation de villa et d'appartement à Nice et au Cap Ferrat",
       lead:
         "Des appartements du centre de Nice aux villas du Cap Ferrat et des hauteurs d'Èze et de Villefranche, je pilote des rénovations pour des propriétaires de toute la Riviera est.",
       sections: [
+        {
+          h: "Les projets que je pilote",
+          p: [
+            "Rénover un appartement à Nice, réaménager une villa à Saint-Jean-Cap-Ferrat, coordonner tous les corps d'état d'une maison à Villefranche ou à Èze : j'interviens pour le propriétaire, aux côtés de l'architecte quand le projet en demande un. Je prépare le programme, compare les devis, coordonne les entreprises et contrôle les travaux jusqu'à la réception.",
+          ],
+        },
         {
           h: "Appartements en ville et villas à flanc de colline",
           p: [
@@ -462,11 +494,18 @@ const fr: PagesCopy = {
       teaser: "L'arrière-pays cannois : Mougins, Valbonne, Grasse et Mouans-Sartoux.",
       metaTitle: "Rénovation de villa Mougins, Valbonne, Grasse | Plan B Concept",
       metaDescription:
-        "Pilotage de rénovation et de construction de villas, mas et bastides à Mougins, Valbonne, Grasse, Opio et Mouans-Sartoux. Bilingue français-anglais.",
-      h1: "Pilotage de projets à Mougins, Valbonne et Grasse",
+        "Rénovation de villa et de maison, extension et construction à Mougins, Valbonne, Grasse, Opio et Mouans-Sartoux. Pilotage indépendant et bilingue.",
+      h1: "Rénovation, extension et construction de villa à Mougins, Valbonne et Grasse",
       lead:
         "Sur les collines derrière Cannes, je pilote la rénovation de villas, mas et bastides, et des constructions neuves sur de plus grands terrains, pour des propriétaires à Mougins, Valbonne, Grasse et dans les villages alentour.",
       sections: [
+        {
+          h: "Rénover, agrandir ou construire une maison",
+          p: [
+            "Pour la rénovation ou l'extension d'une maison à Mougins ou à Valbonne, je pars de l'état de l'existant et de la façon dont la partie neuve s'y raccordera. Pour une construction, je pars du terrain : ce que le PLU autorise, l'accès, la pente, le sol et les réseaux.",
+            "Je ne suis pas constructeur : je vous représente, je réunis l'équipe et je coordonne l'architecte, les bureaux d'études et les entreprises, avec des devis réellement comparables.",
+          ],
+        },
         {
           h: "Des terrains plus grands, des projets différents",
           p: [
@@ -495,7 +534,7 @@ const fr: PagesCopy = {
       metaTitle: "Pilotage de rénovation à Monaco | Plan B Concept",
       metaDescription:
         "Maître d'ouvrage délégué pour la rénovation d'appartements et de villas à Monaco, Beausoleil, Cap-d'Ail et Roquebrune-Cap-Martin. Pilotage bilingue.",
-      h1: "Pilotage de projets à Monaco",
+      h1: "Pilotage de rénovation et de construction à Monaco",
       lead:
         "Je représente des propriétaires qui rénovent appartements et villas à Monaco et dans les communes françaises voisines, là où l'espace est rare, les règles strictes et chaque semaine de travaux compte.",
       sections: [

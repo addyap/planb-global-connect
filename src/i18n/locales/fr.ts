@@ -1,7 +1,7 @@
 const fr = {
   seo: {
     home: {
-      title: "Coordination de travaux Côte d'Azur | Plan B Concept",
+      title: "Plan B Concept | Coordination de travaux Côte d'Azur",
       description: "Maître d'ouvrage délégué et rénovation de villas sur la Côte d'Azur, Var (83) et Alpes-Maritimes (06). Bilingue français-anglais, 30+ ans de terrain.",
     },
     questionnaire: {
